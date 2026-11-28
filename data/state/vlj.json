@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 10,
-    "page": 62,
-    "pages_walked": 684,
+    "page": 74,
+    "pages_walked": 696,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-11-28T17:42:49Z",
+  "last_attempt_at": "2026-11-28T23:50:16Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-11-28T17:44:13Z",
-    "new_posts": 1,
-    "new_threads": 226,
-    "requests": 29,
-    "updated_threads": 333
+    "at": "2026-11-28T23:51:38Z",
+    "new_posts": 0,
+    "new_threads": 216,
+    "requests": 28,
+    "updated_threads": 343
   },
-  "last_success_at": "2026-11-28T17:44:13Z",
+  "last_success_at": "2026-11-28T23:51:38Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -69,7 +69,7 @@
       "pages": 9
     },
     "jacket-art-patches-original-and-reproduction.29": {
-      "backfill_page": 61,
+      "backfill_page": 73,
       "estimate_exact": false,
       "estimated_threads": 1840,
       "name": "Jacket Art / Patches",
@@ -975,7 +975,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-11-28T17:43:34Z",
+  "recent_refreshed_at": "2026-11-28T23:51:02Z",
   "status": "ok",
   "top": {
     "cursor": 0,
