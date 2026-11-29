@@ -1,21 +1,21 @@
 {
   "backfill": {
     "cycle": 1,
-    "node_index": 10,
-    "page": 86,
-    "pages_walked": 708,
+    "node_index": 11,
+    "page": 6,
+    "pages_walked": 720,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-11-29T07:47:23Z",
+  "last_attempt_at": "2026-11-29T18:02:09Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-11-29T07:48:48Z",
-    "new_posts": 2,
-    "new_threads": 228,
-    "requests": 29,
-    "updated_threads": 331
+    "at": "2026-11-29T18:04:06Z",
+    "new_posts": 0,
+    "new_threads": 194,
+    "requests": 40,
+    "updated_threads": 604
   },
-  "last_success_at": "2026-11-29T07:48:48Z",
+  "last_success_at": "2026-11-29T18:04:06Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -69,7 +69,9 @@
       "pages": 9
     },
     "jacket-art-patches-original-and-reproduction.29": {
-      "backfill_page": 85,
+      "backfill_done": true,
+      "backfill_done_at": "2026-11-29T18:03:51Z",
+      "backfill_page": 92,
       "estimate_exact": false,
       "estimated_threads": 1840,
       "name": "Jacket Art / Patches",
@@ -109,6 +111,7 @@
       "pages": 65
     },
     "reproduction-manufacturers.33": {
+      "backfill_page": 5,
       "estimate_exact": false,
       "estimated_threads": 640,
       "name": "Reproduction Manufacturers",
@@ -982,10 +985,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-11-29T07:48:09Z",
+  "recent_refreshed_at": "2026-11-29T18:02:54Z",
   "status": "ok",
   "top": {
-    "cursor": 0,
+    "cursor": 12,
     "refreshed_at": "2026-11-26T17:12:00Z"
   }
 }
