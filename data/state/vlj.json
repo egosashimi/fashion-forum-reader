@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 11,
-    "page": 6,
-    "pages_walked": 720,
+    "page": 18,
+    "pages_walked": 732,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-11-29T18:02:09Z",
+  "last_attempt_at": "2026-11-30T00:34:21Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-11-29T18:04:06Z",
-    "new_posts": 0,
-    "new_threads": 194,
-    "requests": 40,
-    "updated_threads": 604
+    "at": "2026-11-30T00:36:21Z",
+    "new_posts": 1,
+    "new_threads": 207,
+    "requests": 41,
+    "updated_threads": 596
   },
-  "last_success_at": "2026-11-29T18:04:06Z",
+  "last_success_at": "2026-11-30T00:36:21Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -111,7 +111,7 @@
       "pages": 65
     },
     "reproduction-manufacturers.33": {
-      "backfill_page": 5,
+      "backfill_page": 17,
       "estimate_exact": false,
       "estimated_threads": 640,
       "name": "Reproduction Manufacturers",
@@ -966,6 +966,13 @@
         1
       ]
     },
+    "vlj:43265": {
+      "fetched_at": "2026-11-30T00:36:21Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vlj:6885": {
       "fetched_at": "2026-11-14T22:43:55Z",
       "page_count": 25,
@@ -985,10 +992,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-11-29T18:02:54Z",
+  "recent_refreshed_at": "2026-11-30T00:35:06Z",
   "status": "ok",
   "top": {
-    "cursor": 12,
+    "cursor": 24,
     "refreshed_at": "2026-11-26T17:12:00Z"
   }
 }
