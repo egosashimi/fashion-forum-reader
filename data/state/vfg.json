@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 0,
-    "page": 733,
-    "pages_walked": 732,
+    "page": 745,
+    "pages_walked": 744,
     "started_at": "2026-11-08T17:17:06Z"
   },
-  "last_attempt_at": "2026-11-30T00:33:19Z",
+  "last_attempt_at": "2026-11-30T14:05:38Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-11-30T00:34:20Z",
-    "new_posts": 4,
+    "at": "2026-11-30T14:06:38Z",
+    "new_posts": 18,
     "new_threads": 301,
     "requests": 21,
     "updated_threads": 138
   },
-  "last_success_at": "2026-11-30T00:34:20Z",
+  "last_success_at": "2026-11-30T14:06:38Z",
   "nodes": {
     "public-labels-for-the-label-resource-add-here.41": {
       "estimate_exact": false,
@@ -42,7 +42,7 @@
       "pages": 202
     },
     "public-vintage-fashion-ask-questions-get-answers.39": {
-      "backfill_page": 732,
+      "backfill_page": 744,
       "estimate_exact": false,
       "estimated_threads": 16060,
       "name": "Ask Questions Get Answers",
@@ -267,6 +267,13 @@
         1,
         2,
         3
+      ]
+    },
+    "vfg:85513": {
+      "fetched_at": "2026-11-30T14:06:38Z",
+      "page_count": 1,
+      "pages": [
+        1
       ]
     },
     "vfg:86489": {
@@ -661,7 +668,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-11-30T00:33:41Z",
+  "recent_refreshed_at": "2026-11-30T14:05:59Z",
   "status": "ok",
   "top": {
     "cursor": 0,
