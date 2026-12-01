@@ -1,21 +1,21 @@
 {
   "backfill": {
     "cycle": 1,
-    "node_index": 11,
-    "page": 30,
-    "pages_walked": 744,
+    "node_index": 12,
+    "page": 10,
+    "pages_walked": 756,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-11-30T14:06:39Z",
+  "last_attempt_at": "2026-12-01T05:59:10Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-11-30T14:08:39Z",
-    "new_posts": 20,
+    "at": "2026-12-01T06:01:25Z",
+    "new_posts": 62,
     "new_threads": 208,
-    "requests": 41,
-    "updated_threads": 593
+    "requests": 46,
+    "updated_threads": 591
   },
-  "last_success_at": "2026-11-30T14:08:39Z",
+  "last_success_at": "2026-12-01T06:01:25Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -36,10 +36,11 @@
       "pages": 31
     },
     "ebay-auction-talk.20": {
+      "backfill_page": 9,
       "estimate_exact": false,
-      "estimated_threads": 5380,
+      "estimated_threads": 5400,
       "name": "eBay / Auction Talk",
-      "pages": 269
+      "pages": 270
     },
     "foreign-flight-jackets.12": {
       "backfill_done": true,
@@ -111,7 +112,9 @@
       "pages": 65
     },
     "reproduction-manufacturers.33": {
-      "backfill_page": 29,
+      "backfill_done": true,
+      "backfill_done_at": "2026-12-01T06:00:40Z",
+      "backfill_page": 32,
       "estimate_exact": false,
       "estimated_threads": 640,
       "name": "Reproduction Manufacturers",
@@ -384,6 +387,13 @@
         3
       ]
     },
+    "vlj:26643": {
+      "fetched_at": "2026-12-01T06:01:19Z",
+      "page_count": 2,
+      "pages": [
+        1
+      ]
+    },
     "vlj:26972": {
       "fetched_at": "2026-11-26T17:12:42Z",
       "page_count": 3,
@@ -475,6 +485,13 @@
         1,
         2,
         3
+      ]
+    },
+    "vlj:36457": {
+      "fetched_at": "2026-12-01T06:01:10Z",
+      "page_count": 1,
+      "pages": [
+        1
       ]
     },
     "vlj:40187": {
@@ -980,6 +997,34 @@
         1
       ]
     },
+    "vlj:43266": {
+      "fetched_at": "2026-12-01T06:01:23Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vlj:43268": {
+      "fetched_at": "2026-12-01T06:01:25Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vlj:43269": {
+      "fetched_at": "2026-12-01T06:01:16Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vlj:43270": {
+      "fetched_at": "2026-12-01T06:01:13Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vlj:6885": {
       "fetched_at": "2026-11-14T22:43:55Z",
       "page_count": 25,
@@ -999,10 +1044,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-11-30T14:07:24Z",
+  "recent_refreshed_at": "2026-12-01T05:59:55Z",
   "status": "ok",
   "top": {
-    "cursor": 36,
+    "cursor": 48,
     "refreshed_at": "2026-11-26T17:12:00Z"
   }
 }
