@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 0,
-    "page": 757,
-    "pages_walked": 756,
+    "page": 769,
+    "pages_walked": 768,
     "started_at": "2026-11-08T17:17:06Z"
   },
-  "last_attempt_at": "2026-12-01T05:58:12Z",
+  "last_attempt_at": "2026-12-02T03:12:43Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-01T05:59:09Z",
-    "new_posts": 0,
-    "new_threads": 299,
-    "requests": 20,
-    "updated_threads": 140
+    "at": "2026-12-02T03:14:31Z",
+    "new_posts": 14,
+    "new_threads": 304,
+    "requests": 37,
+    "updated_threads": 413
   },
-  "last_success_at": "2026-12-01T05:59:09Z",
+  "last_success_at": "2026-12-02T03:14:31Z",
   "nodes": {
     "public-labels-for-the-label-resource-add-here.41": {
       "estimate_exact": false,
@@ -42,11 +42,11 @@
       "pages": 202
     },
     "public-vintage-fashion-ask-questions-get-answers.39": {
-      "backfill_page": 756,
+      "backfill_page": 768,
       "estimate_exact": false,
-      "estimated_threads": 16060,
+      "estimated_threads": 16080,
       "name": "Ask Questions Get Answers",
-      "pages": 803
+      "pages": 804
     },
     "public-workshops-specialty-vintage-topics.43": {
       "estimate_exact": false,
@@ -649,6 +649,41 @@
         1
       ]
     },
+    "vfg:88385": {
+      "fetched_at": "2026-12-02T03:14:19Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88386": {
+      "fetched_at": "2026-12-02T03:14:31Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88387": {
+      "fetched_at": "2026-12-02T03:14:25Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88403": {
+      "fetched_at": "2026-12-02T03:14:28Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88404": {
+      "fetched_at": "2026-12-02T03:14:22Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vfg:9332": {
       "fetched_at": "2026-11-11T01:26:07Z",
       "page_count": 5,
@@ -668,10 +703,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-01T05:58:33Z",
+  "recent_refreshed_at": "2026-12-02T03:13:04Z",
   "status": "ok",
   "top": {
-    "cursor": 0,
+    "cursor": 16,
     "refreshed_at": "2026-11-28T17:42:12Z"
   }
 }

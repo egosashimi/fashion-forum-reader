@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 12,
-    "page": 10,
-    "pages_walked": 756,
+    "page": 22,
+    "pages_walked": 768,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-12-01T05:59:10Z",
+  "last_attempt_at": "2026-12-02T03:14:32Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-01T06:01:25Z",
-    "new_posts": 62,
-    "new_threads": 208,
-    "requests": 46,
-    "updated_threads": 591
+    "at": "2026-12-02T03:30:11Z",
+    "new_posts": 52,
+    "new_threads": 239,
+    "requests": 52,
+    "updated_threads": 570
   },
-  "last_success_at": "2026-12-01T06:01:25Z",
+  "last_success_at": "2026-12-02T03:30:11Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -36,7 +36,7 @@
       "pages": 31
     },
     "ebay-auction-talk.20": {
-      "backfill_page": 9,
+      "backfill_page": 21,
       "estimate_exact": false,
       "estimated_threads": 5400,
       "name": "eBay / Auction Talk",
@@ -310,10 +310,11 @@
       ]
     },
     "vlj:24295": {
-      "fetched_at": "2026-11-30T14:08:39Z",
+      "fetched_at": "2026-12-02T03:29:49Z",
       "page_count": 12,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "vlj:25051": {
@@ -388,10 +389,11 @@
       ]
     },
     "vlj:26643": {
-      "fetched_at": "2026-12-01T06:01:19Z",
+      "fetched_at": "2026-12-02T03:30:11Z",
       "page_count": 2,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "vlj:26972": {
@@ -572,6 +574,13 @@
     "vlj:43107": {
       "fetched_at": "2026-11-11T19:52:42Z",
       "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vlj:43108": {
+      "fetched_at": "2026-12-02T03:30:11Z",
+      "page_count": 2,
       "pages": [
         1
       ]
@@ -1025,6 +1034,27 @@
         1
       ]
     },
+    "vlj:43271": {
+      "fetched_at": "2026-12-02T03:30:03Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vlj:43274": {
+      "fetched_at": "2026-12-02T03:29:52Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vlj:43275": {
+      "fetched_at": "2026-12-02T03:29:49Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vlj:6885": {
       "fetched_at": "2026-11-14T22:43:55Z",
       "page_count": 25,
@@ -1044,10 +1074,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-01T05:59:55Z",
+  "recent_refreshed_at": "2026-12-02T03:18:53Z",
   "status": "ok",
   "top": {
-    "cursor": 48,
+    "cursor": 60,
     "refreshed_at": "2026-11-26T17:12:00Z"
   }
 }

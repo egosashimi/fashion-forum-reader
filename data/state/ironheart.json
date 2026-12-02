@@ -8,14 +8,14 @@
     "pages_walked": 345,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-01T06:01:26Z",
-  "last_error": null,
+  "last_attempt_at": "2026-12-02T03:30:12Z",
+  "last_error": "recent: https://forum.ironheart.co.uk/api/categories: HTTP 502; posts: https://forum.ironheart.co.uk/api/topic/10554?page=2: HTTP 502",
   "last_run": {
-    "at": "2026-12-01T06:01:50Z",
-    "new_posts": 120,
+    "at": "2026-12-02T03:31:30Z",
+    "new_posts": 0,
     "new_threads": 0,
-    "requests": 9,
-    "updated_threads": 21
+    "requests": 7,
+    "updated_threads": 0
   },
   "last_success_at": "2026-12-01T06:01:50Z",
   "nodes": {
@@ -2843,7 +2843,7 @@
     }
   },
   "recent_refreshed_at": "2026-12-01T06:01:32Z",
-  "status": "ok",
+  "status": "error",
   "top": {
     "cursor": 0,
     "refreshed_at": "2026-11-30T14:09:16Z"

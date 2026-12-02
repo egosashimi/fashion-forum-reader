@@ -2,27 +2,27 @@
   "backfill": {
     "cycle": 1,
     "node_index": 0,
-    "page": 757,
-    "pages_walked": 756,
+    "page": 769,
+    "pages_walked": 768,
     "started_at": "2026-11-08T17:14:01Z"
   },
-  "last_attempt_at": "2026-12-01T05:56:22Z",
+  "last_attempt_at": "2026-12-02T03:11:26Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-01T05:57:37Z",
+    "at": "2026-12-02T03:12:26Z",
     "new_posts": 57,
-    "new_threads": 242,
-    "requests": 26,
-    "updated_threads": 164
+    "new_threads": 243,
+    "requests": 21,
+    "updated_threads": 39
   },
-  "last_success_at": "2026-12-01T05:57:37Z",
+  "last_success_at": "2026-12-02T03:12:26Z",
   "nodes": {
     "outerwear-and-workwear.4": {
-      "backfill_page": 756,
+      "backfill_page": 768,
       "estimate_exact": false,
-      "estimated_threads": 17040,
+      "estimated_threads": 17060,
       "name": "Outerwear and Workwear",
-      "pages": 852
+      "pages": 853
     }
   },
   "posts": {
@@ -110,6 +110,13 @@
         1,
         2,
         3
+      ]
+    },
+    "fedoralounge:105296": {
+      "fetched_at": "2026-12-02T03:12:20Z",
+      "page_count": 23,
+      "pages": [
+        1
       ]
     },
     "fedoralounge:106219": {
@@ -919,6 +926,34 @@
         1
       ]
     },
+    "fedoralounge:124576": {
+      "fetched_at": "2026-12-02T03:12:17Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "fedoralounge:124582": {
+      "fetched_at": "2026-12-02T03:12:26Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "fedoralounge:124583": {
+      "fetched_at": "2026-12-02T03:12:11Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "fedoralounge:124585": {
+      "fetched_at": "2026-12-02T03:12:14Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "fedoralounge:14096": {
       "fetched_at": "2026-11-13T19:55:29Z",
       "page_count": 86,
@@ -978,6 +1013,13 @@
         1,
         2,
         3
+      ]
+    },
+    "fedoralounge:6796": {
+      "fetched_at": "2026-12-02T03:12:23Z",
+      "page_count": 21,
+      "pages": [
+        1
       ]
     },
     "fedoralounge:70770": {
@@ -1201,7 +1243,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-01T05:56:28Z",
+  "recent_refreshed_at": "2026-12-02T03:11:32Z",
   "status": "ok",
   "top": {
     "cursor": 0,
