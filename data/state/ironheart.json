@@ -8,10 +8,10 @@
     "pages_walked": 345,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-02T03:30:12Z",
+  "last_attempt_at": "2026-12-03T02:50:59Z",
   "last_error": "recent: https://forum.ironheart.co.uk/api/categories: HTTP 502; posts: https://forum.ironheart.co.uk/api/topic/10554?page=2: HTTP 502",
   "last_run": {
-    "at": "2026-12-02T03:31:30Z",
+    "at": "2026-12-03T02:52:17Z",
     "new_posts": 0,
     "new_threads": 0,
     "requests": 7,
