@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 0,
-    "page": 781,
-    "pages_walked": 780,
+    "page": 793,
+    "pages_walked": 792,
     "started_at": "2026-11-08T17:17:06Z"
   },
-  "last_attempt_at": "2026-12-03T02:47:00Z",
+  "last_attempt_at": "2026-12-04T04:38:40Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-03T02:48:42Z",
-    "new_posts": 6,
-    "new_threads": 300,
-    "requests": 35,
-    "updated_threads": 408
+    "at": "2026-12-04T04:40:07Z",
+    "new_posts": 26,
+    "new_threads": 305,
+    "requests": 30,
+    "updated_threads": 236
   },
-  "last_success_at": "2026-12-03T02:48:42Z",
+  "last_success_at": "2026-12-04T04:40:07Z",
   "nodes": {
     "public-labels-for-the-label-resource-add-here.41": {
       "estimate_exact": false,
@@ -42,7 +42,7 @@
       "pages": 202
     },
     "public-vintage-fashion-ask-questions-get-answers.39": {
-      "backfill_page": 780,
+      "backfill_page": 792,
       "estimate_exact": false,
       "estimated_threads": 16080,
       "name": "Ask Questions Get Answers",
@@ -197,6 +197,13 @@
         3
       ]
     },
+    "vfg:66782": {
+      "fetched_at": "2026-12-04T04:40:04Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vfg:68529": {
       "fetched_at": "2026-11-13T11:20:10Z",
       "page_count": 4,
@@ -301,6 +308,13 @@
     },
     "vfg:86772": {
       "fetched_at": "2026-11-12T11:36:16Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:87497": {
+      "fetched_at": "2026-12-04T04:39:52Z",
       "page_count": 1,
       "pages": [
         1
@@ -705,6 +719,34 @@
         1
       ]
     },
+    "vfg:88409": {
+      "fetched_at": "2026-12-04T04:40:07Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88411": {
+      "fetched_at": "2026-12-04T04:39:58Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88413": {
+      "fetched_at": "2026-12-04T04:40:01Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88416": {
+      "fetched_at": "2026-12-04T04:39:55Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vfg:9332": {
       "fetched_at": "2026-11-11T01:26:07Z",
       "page_count": 5,
@@ -724,10 +766,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-03T02:47:21Z",
+  "recent_refreshed_at": "2026-12-04T04:39:01Z",
   "status": "ok",
   "top": {
-    "cursor": 32,
-    "refreshed_at": "2026-11-28T17:42:12Z"
+    "cursor": 0,
+    "refreshed_at": "2026-12-04T04:39:13Z"
   }
 }
