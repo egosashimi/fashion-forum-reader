@@ -1,21 +1,21 @@
 {
   "backfill": {
     "cycle": 1,
-    "node_index": 2,
-    "page": 60,
-    "pages_walked": 864,
+    "node_index": 4,
+    "page": 10,
+    "pages_walked": 876,
     "started_at": "2026-11-08T17:17:06Z"
   },
-  "last_attempt_at": "2026-12-06T07:56:13Z",
+  "last_attempt_at": "2026-12-06T18:02:23Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-06T07:57:13Z",
-    "new_posts": 2,
-    "new_threads": 286,
+    "at": "2026-12-06T18:03:23Z",
+    "new_posts": 1,
+    "new_threads": 228,
     "requests": 21,
-    "updated_threads": 156
+    "updated_threads": 184
   },
-  "last_success_at": "2026-12-06T07:57:13Z",
+  "last_success_at": "2026-12-06T18:03:23Z",
   "nodes": {
     "public-labels-for-the-label-resource-add-here.41": {
       "backfill_done": true,
@@ -27,7 +27,9 @@
       "pages": 1
     },
     "public-show-and-tell-share-your-treasures.40": {
-      "backfill_page": 59,
+      "backfill_done": true,
+      "backfill_done_at": "2026-12-06T18:02:50Z",
+      "backfill_page": 61,
       "estimate_exact": false,
       "estimated_threads": 1220,
       "name": "Show and Tell",
@@ -40,6 +42,7 @@
       "pages": 162
     },
     "public-vintage-chatter-anything-and-everything.47": {
+      "backfill_page": 9,
       "estimate_exact": false,
       "estimated_threads": 4040,
       "name": "Vintage Chatter",
@@ -55,6 +58,9 @@
       "pages": 804
     },
     "public-workshops-specialty-vintage-topics.43": {
+      "backfill_done": true,
+      "backfill_done_at": "2026-12-06T18:02:53Z",
+      "backfill_page": 1,
       "estimate_exact": false,
       "estimated_threads": 20,
       "name": "Workshops",
@@ -809,6 +815,13 @@
         1
       ]
     },
+    "vfg:88429": {
+      "fetched_at": "2026-12-06T18:03:23Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vfg:9332": {
       "fetched_at": "2026-11-11T01:26:07Z",
       "page_count": 5,
@@ -828,7 +841,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-06T07:56:34Z",
+  "recent_refreshed_at": "2026-12-06T18:02:44Z",
   "status": "ok",
   "top": {
     "cursor": 0,
