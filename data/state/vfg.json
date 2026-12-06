@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 2,
-    "page": 36,
-    "pages_walked": 840,
+    "page": 48,
+    "pages_walked": 852,
     "started_at": "2026-11-08T17:17:06Z"
   },
-  "last_attempt_at": "2026-12-05T18:16:14Z",
+  "last_attempt_at": "2026-12-06T00:21:02Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-05T18:17:14Z",
-    "new_posts": 2,
-    "new_threads": 278,
+    "at": "2026-12-06T00:22:02Z",
+    "new_posts": 1,
+    "new_threads": 274,
     "requests": 21,
-    "updated_threads": 163
+    "updated_threads": 168
   },
-  "last_success_at": "2026-12-05T18:17:14Z",
+  "last_success_at": "2026-12-06T00:22:02Z",
   "nodes": {
     "public-labels-for-the-label-resource-add-here.41": {
       "backfill_done": true,
@@ -27,7 +27,7 @@
       "pages": 1
     },
     "public-show-and-tell-share-your-treasures.40": {
-      "backfill_page": 35,
+      "backfill_page": 47,
       "estimate_exact": false,
       "estimated_threads": 1220,
       "name": "Show and Tell",
@@ -795,6 +795,13 @@
         1
       ]
     },
+    "vfg:88425": {
+      "fetched_at": "2026-12-06T00:22:02Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vfg:9332": {
       "fetched_at": "2026-11-11T01:26:07Z",
       "page_count": 5,
@@ -814,7 +821,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-05T18:16:35Z",
+  "recent_refreshed_at": "2026-12-06T00:21:23Z",
   "status": "ok",
   "top": {
     "cursor": 0,
