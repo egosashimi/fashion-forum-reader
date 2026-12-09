@@ -8,23 +8,23 @@
     "pages_walked": 345,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-09T06:00:45Z",
+  "last_attempt_at": "2026-12-09T21:30:44Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-09T06:01:45Z",
-    "new_posts": 120,
-    "new_threads": 0,
+    "at": "2026-12-09T21:31:44Z",
+    "new_posts": 119,
+    "new_threads": 2,
     "requests": 21,
-    "updated_threads": 40
+    "updated_threads": 87
   },
-  "last_success_at": "2026-12-09T06:01:45Z",
+  "last_success_at": "2026-12-09T21:31:44Z",
   "nodes": {
     "10": {
       "backfill_done": true,
       "backfill_done_at": "2026-11-09T20:03:39Z",
       "backfill_page": 32,
       "estimate_exact": true,
-      "estimated_threads": 639,
+      "estimated_threads": 640,
       "name": "Shirting",
       "pages": 32
     },
@@ -51,7 +51,7 @@
       "backfill_done_at": "2026-11-10T03:46:14Z",
       "backfill_page": 19,
       "estimate_exact": true,
-      "estimated_threads": 386,
+      "estimated_threads": 388,
       "name": "Jackets",
       "pages": 20
     },
@@ -402,7 +402,7 @@
       "backfill_done_at": "2026-11-12T02:27:01Z",
       "backfill_page": 1,
       "estimate_exact": true,
-      "estimated_threads": 19,
+      "estimated_threads": 18,
       "name": "Future and Planned Products › Non Seasonal Product Preview",
       "pages": 1
     },
@@ -924,7 +924,7 @@
       "backfill_done_at": "2026-11-08T17:21:06Z",
       "backfill_page": 1,
       "estimate_exact": true,
-      "estimated_threads": 12,
+      "estimated_threads": 13,
       "name": "Some Really Boring (but useful) and Some Really Interesting Stuff!",
       "pages": 1
     },
@@ -1922,6 +1922,13 @@
         1
       ]
     },
+    "ironheart:19581": {
+      "fetched_at": "2026-12-09T21:31:32Z",
+      "page_count": 3,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:19586": {
       "fetched_at": "2026-11-13T02:05:41Z",
       "page_count": 2,
@@ -2327,6 +2334,13 @@
         3
       ]
     },
+    "ironheart:2623": {
+      "fetched_at": "2026-12-09T21:31:38Z",
+      "page_count": 5,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:2753": {
       "fetched_at": "2026-12-08T04:36:05Z",
       "page_count": 14,
@@ -2600,11 +2614,12 @@
       ]
     },
     "ironheart:52": {
-      "fetched_at": "2026-12-09T06:01:42Z",
+      "fetched_at": "2026-12-09T21:31:35Z",
       "page_count": 163,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:5302": {
@@ -2771,10 +2786,11 @@
       ]
     },
     "ironheart:6880": {
-      "fetched_at": "2026-12-09T06:01:30Z",
-      "page_count": 3,
+      "fetched_at": "2026-12-09T21:31:29Z",
+      "page_count": 4,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:6903": {
@@ -2786,11 +2802,12 @@
       ]
     },
     "ironheart:6911": {
-      "fetched_at": "2026-12-09T06:01:33Z",
+      "fetched_at": "2026-12-09T21:31:44Z",
       "page_count": 88,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:6918": {
@@ -2949,6 +2966,13 @@
     "ironheart:7815": {
       "fetched_at": "2026-11-21T19:38:04Z",
       "page_count": 6,
+      "pages": [
+        1
+      ]
+    },
+    "ironheart:7826": {
+      "fetched_at": "2026-12-09T21:31:41Z",
+      "page_count": 3,
       "pages": [
         1
       ]
@@ -3196,10 +3220,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-09T06:00:51Z",
+  "recent_refreshed_at": "2026-12-09T21:30:50Z",
   "status": "ok",
   "top": {
-    "cursor": 292,
+    "cursor": 328,
     "refreshed_at": "2026-11-30T14:09:16Z"
   }
 }

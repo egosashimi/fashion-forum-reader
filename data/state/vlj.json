@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 12,
-    "page": 190,
-    "pages_walked": 936,
+    "page": 202,
+    "pages_walked": 948,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-12-09T05:58:39Z",
+  "last_attempt_at": "2026-12-09T21:28:37Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-09T06:00:45Z",
-    "new_posts": 28,
-    "new_threads": 241,
+    "at": "2026-12-09T21:30:43Z",
+    "new_posts": 42,
+    "new_threads": 240,
     "requests": 43,
-    "updated_threads": 562
+    "updated_threads": 569
   },
-  "last_success_at": "2026-12-09T06:00:45Z",
+  "last_success_at": "2026-12-09T21:30:43Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -36,7 +36,7 @@
       "pages": 31
     },
     "ebay-auction-talk.20": {
-      "backfill_page": 189,
+      "backfill_page": 201,
       "estimate_exact": false,
       "estimated_threads": 5400,
       "name": "eBay / Auction Talk",
@@ -441,10 +441,11 @@
       ]
     },
     "vlj:29863": {
-      "fetched_at": "2026-12-09T06:00:42Z",
+      "fetched_at": "2026-12-09T21:30:43Z",
       "page_count": 15,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "vlj:29871": {
@@ -516,6 +517,13 @@
     "vlj:37521": {
       "fetched_at": "2026-12-08T04:35:08Z",
       "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vlj:39175": {
+      "fetched_at": "2026-12-09T21:30:40Z",
+      "page_count": 18,
       "pages": [
         1
       ]
@@ -1263,6 +1271,13 @@
         1
       ]
     },
+    "vlj:43303": {
+      "fetched_at": "2026-12-09T21:30:37Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vlj:6885": {
       "fetched_at": "2026-11-14T22:43:55Z",
       "page_count": 25,
@@ -1282,10 +1297,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-09T05:59:24Z",
+  "recent_refreshed_at": "2026-12-09T21:29:22Z",
   "status": "ok",
   "top": {
-    "cursor": 48,
+    "cursor": 60,
     "refreshed_at": "2026-12-04T04:41:29Z"
   }
 }

@@ -8,16 +8,16 @@
     "pages_walked": 853,
     "started_at": "2026-11-08T17:14:01Z"
   },
-  "last_attempt_at": "2026-12-09T05:57:09Z",
+  "last_attempt_at": "2026-12-09T21:27:06Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-09T05:57:24Z",
-    "new_posts": 25,
-    "new_threads": 2,
-    "requests": 6,
-    "updated_threads": 40
+    "at": "2026-12-09T21:27:25Z",
+    "new_posts": 65,
+    "new_threads": 0,
+    "requests": 7,
+    "updated_threads": 42
   },
-  "last_success_at": "2026-12-09T05:57:24Z",
+  "last_success_at": "2026-12-09T21:27:25Z",
   "nodes": {
     "outerwear-and-workwear.4": {
       "backfill_done": true,
@@ -457,6 +457,13 @@
       "pages": [
         1,
         2
+      ]
+    },
+    "fedoralounge:124053": {
+      "fetched_at": "2026-12-09T21:27:22Z",
+      "page_count": 1,
+      "pages": [
+        1
       ]
     },
     "fedoralounge:124082": {
@@ -1165,6 +1172,13 @@
         3
       ]
     },
+    "fedoralounge:19827": {
+      "fetched_at": "2026-12-09T21:27:16Z",
+      "page_count": 6,
+      "pages": [
+        1
+      ]
+    },
     "fedoralounge:22593": {
       "fetched_at": "2026-11-14T10:43:46Z",
       "page_count": 88,
@@ -1256,6 +1270,13 @@
         1,
         2,
         3
+      ]
+    },
+    "fedoralounge:78722": {
+      "fetched_at": "2026-12-09T21:27:19Z",
+      "page_count": 15,
+      "pages": [
+        1
       ]
     },
     "fedoralounge:79613": {
@@ -1384,10 +1405,11 @@
       ]
     },
     "fedoralounge:94230": {
-      "fetched_at": "2026-12-09T05:57:24Z",
+      "fetched_at": "2026-12-09T21:27:25Z",
       "page_count": 10,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "fedoralounge:94712": {
@@ -1476,7 +1498,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-09T05:57:15Z",
+  "recent_refreshed_at": "2026-12-09T21:27:13Z",
   "status": "ok",
   "top": {
     "cursor": 0,
