@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 12,
-    "page": 214,
-    "pages_walked": 960,
+    "page": 226,
+    "pages_walked": 972,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-12-10T14:40:44Z",
+  "last_attempt_at": "2026-12-11T07:45:27Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-10T14:42:53Z",
-    "new_posts": 71,
-    "new_threads": 228,
-    "requests": 44,
-    "updated_threads": 575
+    "at": "2026-12-11T07:47:33Z",
+    "new_posts": 42,
+    "new_threads": 229,
+    "requests": 43,
+    "updated_threads": 572
   },
-  "last_success_at": "2026-12-10T14:42:53Z",
+  "last_success_at": "2026-12-11T07:47:33Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -36,7 +36,7 @@
       "pages": 31
     },
     "ebay-auction-talk.20": {
-      "backfill_page": 213,
+      "backfill_page": 225,
       "estimate_exact": false,
       "estimated_threads": 5400,
       "name": "eBay / Auction Talk",
@@ -523,11 +523,12 @@
       ]
     },
     "vlj:39175": {
-      "fetched_at": "2026-12-10T14:42:47Z",
+      "fetched_at": "2026-12-11T07:47:30Z",
       "page_count": 18,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "vlj:40187": {
@@ -650,10 +651,11 @@
       ]
     },
     "vlj:43130": {
-      "fetched_at": "2026-12-10T14:42:50Z",
+      "fetched_at": "2026-12-11T07:47:33Z",
       "page_count": 2,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "vlj:43136": {
@@ -1294,6 +1296,13 @@
         1
       ]
     },
+    "vlj:43305": {
+      "fetched_at": "2026-12-11T07:47:27Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vlj:6885": {
       "fetched_at": "2026-11-14T22:43:55Z",
       "page_count": 25,
@@ -1313,10 +1322,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-10T14:41:29Z",
+  "recent_refreshed_at": "2026-12-11T07:46:12Z",
   "status": "ok",
   "top": {
-    "cursor": 72,
-    "refreshed_at": "2026-12-04T04:41:29Z"
+    "cursor": 0,
+    "refreshed_at": "2026-12-11T07:46:48Z"
   }
 }
