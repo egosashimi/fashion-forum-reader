@@ -8,16 +8,16 @@
     "pages_walked": 202,
     "started_at": "2026-11-08T17:15:33Z"
   },
-  "last_attempt_at": "2026-12-12T02:39:29Z",
-  "last_error": "recent: https://supertalk.superfuture.com/forum/22-superdenim/?rss=1: HTTPSConnectionPool(host='supertalk.superfuture.com', port=443): Read timed out. (read timeout=30)",
+  "last_attempt_at": "2026-12-12T18:38:39Z",
+  "last_error": null,
   "last_run": {
-    "at": "2026-12-12T02:41:20Z",
+    "at": "2026-12-12T18:38:45Z",
     "new_posts": 0,
     "new_threads": 0,
-    "requests": 4,
-    "updated_threads": 0
+    "requests": 3,
+    "updated_threads": 60
   },
-  "last_success_at": "2026-12-11T07:43:47Z",
+  "last_success_at": "2026-12-12T18:38:45Z",
   "nodes": {
     "22-superdenim": {
       "backfill_done": true,
@@ -544,8 +544,8 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-11T07:43:29Z",
-  "status": "error",
+  "recent_refreshed_at": "2026-12-12T18:38:45Z",
+  "status": "ok",
   "top": {
     "cursor": 0,
     "refreshed_at": "2026-12-11T07:43:47Z"
