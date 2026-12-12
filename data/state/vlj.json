@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 12,
-    "page": 226,
-    "pages_walked": 972,
+    "page": 238,
+    "pages_walked": 984,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-12-11T07:45:27Z",
+  "last_attempt_at": "2026-12-12T02:43:07Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-11T07:47:33Z",
-    "new_posts": 42,
-    "new_threads": 229,
-    "requests": 43,
-    "updated_threads": 572
+    "at": "2026-12-12T02:44:35Z",
+    "new_posts": 40,
+    "new_threads": 227,
+    "requests": 30,
+    "updated_threads": 331
   },
-  "last_success_at": "2026-12-11T07:47:33Z",
+  "last_success_at": "2026-12-12T02:44:35Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -36,7 +36,7 @@
       "pages": 31
     },
     "ebay-auction-talk.20": {
-      "backfill_page": 225,
+      "backfill_page": 237,
       "estimate_exact": false,
       "estimated_threads": 5400,
       "name": "eBay / Auction Talk",
@@ -574,6 +574,13 @@
         3
       ]
     },
+    "vlj:41461": {
+      "fetched_at": "2026-12-12T02:44:32Z",
+      "page_count": 2,
+      "pages": [
+        1
+      ]
+    },
     "vlj:42027": {
       "fetched_at": "2026-12-04T15:13:02Z",
       "page_count": 2,
@@ -617,6 +624,13 @@
     "vlj:42934": {
       "fetched_at": "2026-11-12T11:38:00Z",
       "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vlj:42967": {
+      "fetched_at": "2026-12-12T02:44:35Z",
+      "page_count": 8,
       "pages": [
         1
       ]
@@ -1322,7 +1336,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-11T07:46:12Z",
+  "recent_refreshed_at": "2026-12-12T02:43:53Z",
   "status": "ok",
   "top": {
     "cursor": 0,

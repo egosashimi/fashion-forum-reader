@@ -8,14 +8,14 @@
     "pages_walked": 853,
     "started_at": "2026-11-08T17:14:01Z"
   },
-  "last_attempt_at": "2026-12-11T07:42:39Z",
-  "last_error": null,
+  "last_attempt_at": "2026-12-12T02:39:25Z",
+  "last_error": "https://www.thefedoralounge.com/forums/outerwear-and-workwear.4/index.rss: HTTP 403 bot protection challenge — not bypassing",
   "last_run": {
-    "at": "2026-12-11T07:43:22Z",
-    "new_posts": 95,
-    "new_threads": 2,
-    "requests": 15,
-    "updated_threads": 164
+    "at": "2026-12-12T02:39:29Z",
+    "new_posts": 0,
+    "new_threads": 0,
+    "requests": 2,
+    "updated_threads": 0
   },
   "last_success_at": "2026-12-11T07:43:22Z",
   "nodes": {
@@ -1553,7 +1553,7 @@
     }
   },
   "recent_refreshed_at": "2026-12-11T07:42:46Z",
-  "status": "ok",
+  "status": "blocked",
   "top": {
     "cursor": 0,
     "refreshed_at": "2026-12-11T07:43:04Z"

@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 4,
-    "page": 106,
-    "pages_walked": 972,
+    "page": 118,
+    "pages_walked": 984,
     "started_at": "2026-11-08T17:17:06Z"
   },
-  "last_attempt_at": "2026-12-11T07:43:47Z",
+  "last_attempt_at": "2026-12-12T02:41:21Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-11T07:45:26Z",
-    "new_posts": 2,
-    "new_threads": 294,
-    "requests": 34,
-    "updated_threads": 422
+    "at": "2026-12-12T02:43:06Z",
+    "new_posts": 18,
+    "new_threads": 297,
+    "requests": 36,
+    "updated_threads": 411
   },
-  "last_success_at": "2026-12-11T07:45:26Z",
+  "last_success_at": "2026-12-12T02:43:06Z",
   "nodes": {
     "public-labels-for-the-label-resource-add-here.41": {
       "backfill_done": true,
@@ -42,7 +42,7 @@
       "pages": 162
     },
     "public-vintage-chatter-anything-and-everything.47": {
-      "backfill_page": 105,
+      "backfill_page": 117,
       "estimate_exact": false,
       "estimated_threads": 4040,
       "name": "Vintage Chatter",
@@ -211,6 +211,13 @@
     },
     "vfg:66782": {
       "fetched_at": "2026-12-04T04:40:04Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:67698": {
+      "fetched_at": "2026-12-12T02:43:00Z",
       "page_count": 1,
       "pages": [
         1
@@ -913,6 +920,27 @@
         1
       ]
     },
+    "vfg:88454": {
+      "fetched_at": "2026-12-12T02:42:57Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88455": {
+      "fetched_at": "2026-12-12T02:43:06Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88456": {
+      "fetched_at": "2026-12-12T02:43:03Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vfg:9332": {
       "fetched_at": "2026-11-11T01:26:07Z",
       "page_count": 5,
@@ -932,10 +960,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-11T07:44:08Z",
+  "recent_refreshed_at": "2026-12-12T02:41:42Z",
   "status": "ok",
   "top": {
-    "cursor": 16,
+    "cursor": 32,
     "refreshed_at": "2026-12-08T04:32:28Z"
   }
 }

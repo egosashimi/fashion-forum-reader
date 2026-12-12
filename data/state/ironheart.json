@@ -8,16 +8,16 @@
     "pages_walked": 345,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-11T07:47:34Z",
+  "last_attempt_at": "2026-12-12T02:44:35Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-11T07:48:34Z",
-    "new_posts": 119,
+    "at": "2026-12-12T02:45:36Z",
+    "new_posts": 120,
     "new_threads": 0,
     "requests": 21,
-    "updated_threads": 65
+    "updated_threads": 116
   },
-  "last_success_at": "2026-12-11T07:48:34Z",
+  "last_success_at": "2026-12-12T02:45:36Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -915,7 +915,7 @@
       "backfill_done_at": "2026-11-11T11:21:39Z",
       "backfill_page": 1,
       "estimate_exact": true,
-      "estimated_threads": 17,
+      "estimated_threads": 18,
       "name": "GOOD ART HLYWD",
       "pages": 1
     },
@@ -1971,11 +1971,12 @@
       ]
     },
     "ironheart:19598": {
-      "fetched_at": "2026-12-11T07:48:34Z",
-      "page_count": 4,
+      "fetched_at": "2026-12-12T02:45:33Z",
+      "page_count": 5,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:19599": {
@@ -2317,6 +2318,13 @@
         1,
         2,
         3
+      ]
+    },
+    "ironheart:25": {
+      "fetched_at": "2026-12-12T02:45:24Z",
+      "page_count": 33,
+      "pages": [
+        1
       ]
     },
     "ironheart:2549": {
@@ -2695,6 +2703,13 @@
         1
       ]
     },
+    "ironheart:5550": {
+      "fetched_at": "2026-12-12T02:45:30Z",
+      "page_count": 36,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:5614": {
       "fetched_at": "2026-11-29T18:05:01Z",
       "page_count": 101,
@@ -2704,10 +2719,11 @@
       ]
     },
     "ironheart:5615": {
-      "fetched_at": "2026-11-11T19:54:28Z",
+      "fetched_at": "2026-12-12T02:45:27Z",
       "page_count": 121,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:5629": {
@@ -2730,6 +2746,13 @@
       "pages": [
         1,
         2
+      ]
+    },
+    "ironheart:620": {
+      "fetched_at": "2026-12-12T02:45:36Z",
+      "page_count": 22,
+      "pages": [
+        1
       ]
     },
     "ironheart:6236": {
@@ -2960,10 +2983,11 @@
       ]
     },
     "ironheart:763": {
-      "fetched_at": "2026-11-28T17:44:59Z",
-      "page_count": 62,
+      "fetched_at": "2026-12-12T02:45:21Z",
+      "page_count": 63,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:7633": {
@@ -3262,10 +3286,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-11T07:47:40Z",
+  "recent_refreshed_at": "2026-12-12T02:44:42Z",
   "status": "ok",
   "top": {
-    "cursor": 400,
+    "cursor": 436,
     "refreshed_at": "2026-11-30T14:09:16Z"
   }
 }
