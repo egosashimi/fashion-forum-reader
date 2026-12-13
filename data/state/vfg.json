@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 4,
-    "page": 130,
-    "pages_walked": 996,
+    "page": 142,
+    "pages_walked": 1008,
     "started_at": "2026-11-08T17:17:06Z"
   },
-  "last_attempt_at": "2026-12-12T18:38:46Z",
+  "last_attempt_at": "2026-12-13T09:12:22Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-12T18:40:13Z",
-    "new_posts": 8,
-    "new_threads": 296,
-    "requests": 30,
-    "updated_threads": 248
+    "at": "2026-12-13T09:13:25Z",
+    "new_posts": 3,
+    "new_threads": 288,
+    "requests": 22,
+    "updated_threads": 156
   },
-  "last_success_at": "2026-12-12T18:40:13Z",
+  "last_success_at": "2026-12-13T09:13:25Z",
   "nodes": {
     "public-labels-for-the-label-resource-add-here.41": {
       "backfill_done": true,
@@ -42,7 +42,7 @@
       "pages": 162
     },
     "public-vintage-chatter-anything-and-everything.47": {
-      "backfill_page": 129,
+      "backfill_page": 141,
       "estimate_exact": false,
       "estimated_threads": 4040,
       "name": "Vintage Chatter",
@@ -983,6 +983,20 @@
         1
       ]
     },
+    "vfg:88465": {
+      "fetched_at": "2026-12-13T09:13:25Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88468": {
+      "fetched_at": "2026-12-13T09:13:22Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vfg:9332": {
       "fetched_at": "2026-11-11T01:26:07Z",
       "page_count": 5,
@@ -1002,7 +1016,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-12T18:39:07Z",
+  "recent_refreshed_at": "2026-12-13T09:12:43Z",
   "status": "ok",
   "top": {
     "cursor": 0,
