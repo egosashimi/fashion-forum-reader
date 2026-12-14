@@ -8,16 +8,16 @@
     "pages_walked": 345,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-14T01:14:31Z",
+  "last_attempt_at": "2026-12-14T19:54:10Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-14T01:15:31Z",
-    "new_posts": 101,
-    "new_threads": 1,
+    "at": "2026-12-14T19:55:10Z",
+    "new_posts": 120,
+    "new_threads": 0,
     "requests": 21,
-    "updated_threads": 63
+    "updated_threads": 108
   },
-  "last_success_at": "2026-12-14T01:15:31Z",
+  "last_success_at": "2026-12-14T19:55:10Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -330,7 +330,7 @@
       "backfill_done_at": "2026-11-08T17:21:03Z",
       "backfill_page": 2,
       "estimate_exact": true,
-      "estimated_threads": 24,
+      "estimated_threads": 25,
       "name": "New Forum Frequently Asked Questions",
       "pages": 2
     },
@@ -1191,6 +1191,13 @@
     }
   },
   "posts": {
+    "ironheart:10222": {
+      "fetched_at": "2026-12-14T19:55:10Z",
+      "page_count": 37,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:10233": {
       "fetched_at": "2026-11-25T08:59:48Z",
       "page_count": 16,
@@ -1387,10 +1394,11 @@
       ]
     },
     "ironheart:126": {
-      "fetched_at": "2026-12-14T01:15:22Z",
+      "fetched_at": "2026-12-14T19:54:55Z",
       "page_count": 51,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:12825": {
@@ -2071,10 +2079,11 @@
       ]
     },
     "ironheart:1964": {
-      "fetched_at": "2026-12-05T18:19:28Z",
+      "fetched_at": "2026-12-14T19:54:58Z",
       "page_count": 62,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:19640": {
@@ -2416,11 +2425,12 @@
       ]
     },
     "ironheart:2858": {
-      "fetched_at": "2026-12-14T01:15:19Z",
-      "page_count": 221,
+      "fetched_at": "2026-12-14T19:55:07Z",
+      "page_count": 222,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:30": {
@@ -2808,10 +2818,11 @@
       ]
     },
     "ironheart:6236": {
-      "fetched_at": "2026-11-28T23:52:38Z",
+      "fetched_at": "2026-12-14T19:55:01Z",
       "page_count": 19,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:629": {
@@ -3127,11 +3138,12 @@
       ]
     },
     "ironheart:8010": {
-      "fetched_at": "2026-12-10T14:43:54Z",
+      "fetched_at": "2026-12-14T19:55:04Z",
       "page_count": 42,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:8013": {
@@ -3340,10 +3352,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-14T01:14:37Z",
+  "recent_refreshed_at": "2026-12-14T19:54:16Z",
   "status": "ok",
   "top": {
-    "cursor": 538,
+    "cursor": 574,
     "refreshed_at": "2026-11-30T14:09:16Z"
   }
 }

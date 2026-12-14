@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 13,
-    "page": 4,
-    "pages_walked": 1020,
+    "page": 16,
+    "pages_walked": 1032,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-12-14T01:13:06Z",
+  "last_attempt_at": "2026-12-14T19:52:06Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-14T01:14:31Z",
-    "new_posts": 9,
-    "new_threads": 176,
-    "requests": 29,
-    "updated_threads": 379
+    "at": "2026-12-14T19:54:09Z",
+    "new_posts": 21,
+    "new_threads": 238,
+    "requests": 42,
+    "updated_threads": 573
   },
-  "last_success_at": "2026-12-14T01:14:31Z",
+  "last_success_at": "2026-12-14T19:54:09Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -99,7 +99,7 @@
       "pages": 33
     },
     "photo-gallery-forum.3": {
-      "backfill_page": 3,
+      "backfill_page": 15,
       "estimate_exact": false,
       "estimated_threads": 1300,
       "name": "Photo Gallery",
@@ -137,9 +137,9 @@
       "backfill_done_at": "2026-11-16T06:57:09Z",
       "backfill_page": 112,
       "estimate_exact": false,
-      "estimated_threads": 2240,
+      "estimated_threads": 2260,
       "name": "Vintage",
-      "pages": 112
+      "pages": 113
     }
   },
   "posts": {
@@ -583,6 +583,13 @@
       "pages": [
         1,
         2
+      ]
+    },
+    "vlj:41719": {
+      "fetched_at": "2026-12-14T19:54:09Z",
+      "page_count": 2,
+      "pages": [
+        1
       ]
     },
     "vlj:42027": {
@@ -1337,6 +1344,13 @@
         1
       ]
     },
+    "vlj:43312": {
+      "fetched_at": "2026-12-14T19:54:06Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vlj:6885": {
       "fetched_at": "2026-11-14T22:43:55Z",
       "page_count": 25,
@@ -1356,10 +1370,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-14T01:13:52Z",
+  "recent_refreshed_at": "2026-12-14T19:52:51Z",
   "status": "ok",
   "top": {
-    "cursor": 0,
+    "cursor": 12,
     "refreshed_at": "2026-12-11T07:46:48Z"
   }
 }
