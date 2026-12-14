@@ -1,21 +1,21 @@
 {
   "backfill": {
     "cycle": 1,
-    "node_index": 12,
-    "page": 262,
-    "pages_walked": 1008,
+    "node_index": 13,
+    "page": 4,
+    "pages_walked": 1020,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-12-13T09:13:26Z",
+  "last_attempt_at": "2026-12-14T01:13:06Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-13T09:14:50Z",
-    "new_posts": 20,
-    "new_threads": 236,
+    "at": "2026-12-14T01:14:31Z",
+    "new_posts": 9,
+    "new_threads": 176,
     "requests": 29,
-    "updated_threads": 322
+    "updated_threads": 379
   },
-  "last_success_at": "2026-12-13T09:14:50Z",
+  "last_success_at": "2026-12-14T01:14:31Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -36,7 +36,9 @@
       "pages": 31
     },
     "ebay-auction-talk.20": {
-      "backfill_page": 261,
+      "backfill_done": true,
+      "backfill_done_at": "2026-12-14T01:14:19Z",
+      "backfill_page": 270,
       "estimate_exact": false,
       "estimated_threads": 5400,
       "name": "eBay / Auction Talk",
@@ -97,6 +99,7 @@
       "pages": 33
     },
     "photo-gallery-forum.3": {
+      "backfill_page": 3,
       "estimate_exact": false,
       "estimated_threads": 1300,
       "name": "Photo Gallery",
@@ -1327,6 +1330,13 @@
         1
       ]
     },
+    "vlj:43309": {
+      "fetched_at": "2026-12-14T01:14:31Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vlj:6885": {
       "fetched_at": "2026-11-14T22:43:55Z",
       "page_count": 25,
@@ -1346,7 +1356,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-13T09:14:11Z",
+  "recent_refreshed_at": "2026-12-14T01:13:52Z",
   "status": "ok",
   "top": {
     "cursor": 0,
