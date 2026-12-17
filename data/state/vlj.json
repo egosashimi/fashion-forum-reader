@@ -1,21 +1,23 @@
 {
   "backfill": {
+    "complete": true,
+    "completed_at": "2026-12-17T10:15:17Z",
     "cycle": 1,
-    "node_index": 13,
-    "page": 64,
-    "pages_walked": 1080,
+    "node_index": 14,
+    "page": 1,
+    "pages_walked": 1082,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-12-17T01:52:39Z",
+  "last_attempt_at": "2026-12-17T10:13:50Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-17T01:54:39Z",
-    "new_posts": 1,
-    "new_threads": 211,
-    "requests": 41,
-    "updated_threads": 598
+    "at": "2026-12-17T10:15:17Z",
+    "new_posts": 0,
+    "new_threads": 15,
+    "requests": 30,
+    "updated_threads": 578
   },
-  "last_success_at": "2026-12-17T01:54:39Z",
+  "last_success_at": "2026-12-17T10:15:17Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -99,7 +101,9 @@
       "pages": 33
     },
     "photo-gallery-forum.3": {
-      "backfill_page": 63,
+      "backfill_done": true,
+      "backfill_done_at": "2026-12-17T10:15:17Z",
+      "backfill_page": 65,
       "estimate_exact": false,
       "estimated_threads": 1300,
       "name": "Photo Gallery",
@@ -1406,10 +1410,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-17T01:53:24Z",
+  "recent_refreshed_at": "2026-12-17T10:14:35Z",
   "status": "ok",
   "top": {
-    "cursor": 60,
+    "cursor": 72,
     "refreshed_at": "2026-12-11T07:46:48Z"
   }
 }

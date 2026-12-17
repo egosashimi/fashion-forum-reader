@@ -2,20 +2,20 @@
   "backfill": {
     "cycle": 1,
     "node_index": 5,
-    "page": 12,
-    "pages_walked": 1080,
+    "page": 24,
+    "pages_walked": 1092,
     "started_at": "2026-11-08T17:17:06Z"
   },
-  "last_attempt_at": "2026-12-17T01:51:29Z",
+  "last_attempt_at": "2026-12-17T10:12:52Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-17T01:52:38Z",
+    "at": "2026-12-17T10:13:49Z",
     "new_posts": 0,
-    "new_threads": 272,
-    "requests": 24,
-    "updated_threads": 263
+    "new_threads": 297,
+    "requests": 20,
+    "updated_threads": 144
   },
-  "last_success_at": "2026-12-17T01:52:38Z",
+  "last_success_at": "2026-12-17T10:13:49Z",
   "nodes": {
     "public-labels-for-the-label-resource-add-here.41": {
       "backfill_done": true,
@@ -36,7 +36,7 @@
       "pages": 61
     },
     "public-vfg-fashion-parades.45": {
-      "backfill_page": 11,
+      "backfill_page": 23,
       "estimate_exact": false,
       "estimated_threads": 3240,
       "name": "VFG Fashion Parades",
@@ -1061,7 +1061,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-17T01:51:50Z",
+  "recent_refreshed_at": "2026-12-17T10:13:13Z",
   "status": "ok",
   "top": {
     "cursor": 0,
