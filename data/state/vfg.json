@@ -1,21 +1,21 @@
 {
   "backfill": {
     "cycle": 1,
-    "node_index": 4,
-    "page": 202,
-    "pages_walked": 1068,
+    "node_index": 5,
+    "page": 12,
+    "pages_walked": 1080,
     "started_at": "2026-11-08T17:17:06Z"
   },
-  "last_attempt_at": "2026-12-16T19:33:08Z",
+  "last_attempt_at": "2026-12-17T01:51:29Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-16T19:34:42Z",
+    "at": "2026-12-17T01:52:38Z",
     "new_posts": 0,
-    "new_threads": 285,
-    "requests": 32,
-    "updated_threads": 426
+    "new_threads": 272,
+    "requests": 24,
+    "updated_threads": 263
   },
-  "last_success_at": "2026-12-16T19:34:42Z",
+  "last_success_at": "2026-12-17T01:52:38Z",
   "nodes": {
     "public-labels-for-the-label-resource-add-here.41": {
       "backfill_done": true,
@@ -36,13 +36,16 @@
       "pages": 61
     },
     "public-vfg-fashion-parades.45": {
+      "backfill_page": 11,
       "estimate_exact": false,
       "estimated_threads": 3240,
       "name": "VFG Fashion Parades",
       "pages": 162
     },
     "public-vintage-chatter-anything-and-everything.47": {
-      "backfill_page": 201,
+      "backfill_done": true,
+      "backfill_done_at": "2026-12-17T01:52:05Z",
+      "backfill_page": 202,
       "estimate_exact": false,
       "estimated_threads": 4040,
       "name": "Vintage Chatter",
@@ -1058,10 +1061,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-16T19:33:30Z",
+  "recent_refreshed_at": "2026-12-17T01:51:50Z",
   "status": "ok",
   "top": {
-    "cursor": 32,
-    "refreshed_at": "2026-12-12T18:39:19Z"
+    "cursor": 0,
+    "refreshed_at": "2026-12-17T01:52:02Z"
   }
 }
