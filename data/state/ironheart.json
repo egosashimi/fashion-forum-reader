@@ -3,21 +3,21 @@
     "complete": false,
     "completed_at": "2026-11-15T16:34:17Z",
     "cycle": 2,
-    "node_index": 8,
-    "page": 11,
-    "pages_walked": 420,
+    "node_index": 10,
+    "page": 2,
+    "pages_walked": 435,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-17T18:01:46Z",
+  "last_attempt_at": "2026-12-17T22:22:02Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-17T18:03:31Z",
+    "at": "2026-12-17T22:23:47Z",
     "new_posts": 120,
-    "new_threads": 1,
+    "new_threads": 4,
     "requests": 36,
-    "updated_threads": 469
+    "updated_threads": 531
   },
-  "last_success_at": "2026-12-17T18:03:31Z",
+  "last_success_at": "2026-12-17T22:23:47Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -48,8 +48,8 @@
     },
     "11": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-10T03:46:14Z",
-      "backfill_page": 10,
+      "backfill_done_at": "2026-12-17T22:23:15Z",
+      "backfill_page": 20,
       "estimate_exact": true,
       "estimated_threads": 389,
       "name": "Jackets",
@@ -139,7 +139,7 @@
     "12": {
       "backfill_done": true,
       "backfill_done_at": "2026-11-10T21:27:59Z",
-      "backfill_page": 22,
+      "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 441,
       "name": "Cut & Sewn",
@@ -732,7 +732,7 @@
     },
     "41": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-10T03:46:26Z",
+      "backfill_done_at": "2026-12-17T22:23:26Z",
       "backfill_page": 4,
       "estimate_exact": true,
       "estimated_threads": 65,
@@ -1299,10 +1299,11 @@
       ]
     },
     "ironheart:11544": {
-      "fetched_at": "2026-12-04T04:43:12Z",
+      "fetched_at": "2026-12-17T22:23:32Z",
       "page_count": 13,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:11683": {
@@ -1851,11 +1852,12 @@
       ]
     },
     "ironheart:17774": {
-      "fetched_at": "2026-12-17T10:17:03Z",
+      "fetched_at": "2026-12-17T22:23:38Z",
       "page_count": 12,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:178": {
@@ -1917,11 +1919,12 @@
       ]
     },
     "ironheart:18862": {
-      "fetched_at": "2026-11-28T23:52:32Z",
+      "fetched_at": "2026-12-17T22:23:47Z",
       "page_count": 5,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:18887": {
@@ -2237,11 +2240,12 @@
       ]
     },
     "ironheart:197": {
-      "fetched_at": "2026-12-08T04:36:11Z",
-      "page_count": 150,
+      "fetched_at": "2026-12-17T22:23:35Z",
+      "page_count": 151,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:19725": {
@@ -2833,6 +2837,13 @@
         3
       ]
     },
+    "ironheart:5204": {
+      "fetched_at": "2026-12-17T22:23:42Z",
+      "page_count": 2,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:5302": {
       "fetched_at": "2026-11-10T15:11:32Z",
       "page_count": 141,
@@ -3119,6 +3130,13 @@
     "ironheart:7238": {
       "fetched_at": "2026-11-30T00:37:07Z",
       "page_count": 24,
+      "pages": [
+        1
+      ]
+    },
+    "ironheart:7241": {
+      "fetched_at": "2026-12-17T22:23:44Z",
+      "page_count": 3,
       "pages": [
         1
       ]
@@ -3508,10 +3526,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-17T18:01:52Z",
+  "recent_refreshed_at": "2026-12-17T22:22:08Z",
   "status": "ok",
   "top": {
-    "cursor": 700,
+    "cursor": 716,
     "refreshed_at": "2026-11-30T14:09:16Z"
   }
 }
