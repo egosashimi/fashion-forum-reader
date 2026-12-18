@@ -3,28 +3,28 @@
     "complete": false,
     "completed_at": "2026-11-15T16:34:17Z",
     "cycle": 2,
-    "node_index": 11,
-    "page": 9,
-    "pages_walked": 465,
+    "node_index": 21,
+    "page": 6,
+    "pages_walked": 480,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-18T13:09:01Z",
+  "last_attempt_at": "2026-12-18T19:58:25Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-18T13:10:43Z",
-    "new_posts": 100,
+    "at": "2026-12-18T20:00:04Z",
+    "new_posts": 120,
     "new_threads": 0,
-    "requests": 35,
-    "updated_threads": 449
+    "requests": 34,
+    "updated_threads": 299
   },
-  "last_success_at": "2026-12-18T13:10:43Z",
+  "last_success_at": "2026-12-18T20:00:04Z",
   "nodes": {
     "10": {
       "backfill_done": true,
       "backfill_done_at": "2026-12-17T18:02:43Z",
       "backfill_page": 33,
       "estimate_exact": true,
-      "estimated_threads": 643,
+      "estimated_threads": 644,
       "name": "Shirting",
       "pages": 33
     },
@@ -210,8 +210,8 @@
     },
     "13": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-10T21:28:26Z",
-      "backfill_page": 8,
+      "backfill_done_at": "2026-12-18T19:59:04Z",
+      "backfill_page": 9,
       "estimate_exact": true,
       "estimated_threads": 175,
       "name": "Hardware",
@@ -390,7 +390,7 @@
     },
     "166": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-10T21:28:29Z",
+      "backfill_done_at": "2026-12-18T19:59:07Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 8,
@@ -516,7 +516,7 @@
     },
     "205": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T01:28:58Z",
+      "backfill_done_at": "2026-12-18T19:59:31Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 18,
@@ -606,7 +606,7 @@
     },
     "30": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-10T21:28:32Z",
+      "backfill_done_at": "2026-12-18T19:59:10Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 19,
@@ -615,7 +615,7 @@
     },
     "31": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T01:28:40Z",
+      "backfill_done_at": "2026-12-18T19:59:13Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 18,
@@ -642,7 +642,7 @@
     },
     "326": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T01:28:55Z",
+      "backfill_done_at": "2026-12-18T19:59:28Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 1,
@@ -660,7 +660,7 @@
     },
     "328": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T01:28:52Z",
+      "backfill_done_at": "2026-12-18T19:59:25Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 1,
@@ -669,7 +669,7 @@
     },
     "329": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T01:28:49Z",
+      "backfill_done_at": "2026-12-18T19:59:22Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 6,
@@ -687,7 +687,7 @@
     },
     "34": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T01:28:43Z",
+      "backfill_done_at": "2026-12-18T19:59:16Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 1,
@@ -714,7 +714,7 @@
     },
     "38": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T01:28:46Z",
+      "backfill_done_at": "2026-12-18T19:59:19Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 7,
@@ -742,7 +742,7 @@
     "44": {
       "backfill_done": true,
       "backfill_done_at": "2026-11-11T11:21:36Z",
-      "backfill_page": 12,
+      "backfill_page": 5,
       "estimate_exact": true,
       "estimated_threads": 238,
       "name": "Obbi Good Label",
@@ -1192,10 +1192,11 @@
   },
   "posts": {
     "ironheart:10222": {
-      "fetched_at": "2026-12-14T19:55:10Z",
+      "fetched_at": "2026-12-18T19:59:55Z",
       "page_count": 37,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:10233": {
@@ -1539,6 +1540,13 @@
         3
       ]
     },
+    "ironheart:13742": {
+      "fetched_at": "2026-12-18T19:59:58Z",
+      "page_count": 4,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:13769": {
       "fetched_at": "2026-11-19T12:00:53Z",
       "page_count": 1,
@@ -1831,6 +1839,13 @@
         1
       ]
     },
+    "ironheart:17506": {
+      "fetched_at": "2026-12-18T19:59:49Z",
+      "page_count": 7,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:17510": {
       "fetched_at": "2026-11-22T11:48:16Z",
       "page_count": 9,
@@ -1918,6 +1933,13 @@
       "pages": [
         1,
         2
+      ]
+    },
+    "ironheart:1879": {
+      "fetched_at": "2026-12-18T19:59:52Z",
+      "page_count": 75,
+      "pages": [
+        1
       ]
     },
     "ironheart:18862": {
@@ -3026,10 +3048,11 @@
       ]
     },
     "ironheart:663": {
-      "fetched_at": "2026-12-18T13:10:31Z",
+      "fetched_at": "2026-12-18T20:00:04Z",
       "page_count": 58,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:6668": {
@@ -3553,18 +3576,19 @@
       ]
     },
     "ironheart:9867": {
-      "fetched_at": "2026-12-18T13:10:40Z",
+      "fetched_at": "2026-12-18T20:00:01Z",
       "page_count": 266,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-18T13:09:07Z",
+  "recent_refreshed_at": "2026-12-18T19:58:31Z",
   "status": "ok",
   "top": {
-    "cursor": 752,
-    "refreshed_at": "2026-11-30T14:09:16Z"
+    "cursor": 0,
+    "refreshed_at": "2026-12-18T19:59:01Z"
   }
 }
