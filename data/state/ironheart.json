@@ -3,21 +3,21 @@
     "complete": false,
     "completed_at": "2026-11-15T16:34:17Z",
     "cycle": 2,
-    "node_index": 21,
-    "page": 6,
-    "pages_walked": 480,
+    "node_index": 26,
+    "page": 3,
+    "pages_walked": 495,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-18T19:58:25Z",
+  "last_attempt_at": "2026-12-19T00:47:11Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-18T20:00:04Z",
+    "at": "2026-12-19T00:48:20Z",
     "new_posts": 120,
-    "new_threads": 0,
-    "requests": 34,
-    "updated_threads": 299
+    "new_threads": 1,
+    "requests": 24,
+    "updated_threads": 300
   },
-  "last_success_at": "2026-12-18T20:00:04Z",
+  "last_success_at": "2026-12-19T00:48:20Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -741,8 +741,8 @@
     },
     "44": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T11:21:36Z",
-      "backfill_page": 5,
+      "backfill_done_at": "2026-12-19T00:47:38Z",
+      "backfill_page": 12,
       "estimate_exact": true,
       "estimated_threads": 238,
       "name": "Obbi Good Label",
@@ -912,7 +912,7 @@
     },
     "69": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T11:21:39Z",
+      "backfill_done_at": "2026-12-19T00:47:41Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 18,
@@ -1029,7 +1029,7 @@
     },
     "80": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T11:21:51Z",
+      "backfill_done_at": "2026-12-19T00:47:53Z",
       "backfill_page": 2,
       "estimate_exact": true,
       "estimated_threads": 24,
@@ -1038,7 +1038,7 @@
     },
     "81": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T11:21:54Z",
+      "backfill_done_at": "2026-12-19T00:47:56Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 17,
@@ -1048,7 +1048,7 @@
     "82": {
       "backfill_done": true,
       "backfill_done_at": "2026-11-11T11:22:09Z",
-      "backfill_page": 5,
+      "backfill_page": 2,
       "estimate_exact": true,
       "estimated_threads": 88,
       "name": "GOOD ART HLYWD › Other Accessories",
@@ -1056,7 +1056,7 @@
     },
     "83": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T11:21:45Z",
+      "backfill_done_at": "2026-12-19T00:47:47Z",
       "backfill_page": 2,
       "estimate_exact": true,
       "estimated_threads": 38,
@@ -1192,11 +1192,12 @@
   },
   "posts": {
     "ironheart:10222": {
-      "fetched_at": "2026-12-18T19:59:55Z",
+      "fetched_at": "2026-12-19T00:48:14Z",
       "page_count": 37,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:10233": {
@@ -1541,10 +1542,11 @@
       ]
     },
     "ironheart:13742": {
-      "fetched_at": "2026-12-18T19:59:58Z",
+      "fetched_at": "2026-12-19T00:48:20Z",
       "page_count": 4,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:13769": {
@@ -1818,11 +1820,12 @@
       ]
     },
     "ironheart:17481": {
-      "fetched_at": "2026-12-18T13:10:37Z",
+      "fetched_at": "2026-12-19T00:48:05Z",
       "page_count": 7,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:17486": {
@@ -1840,10 +1843,11 @@
       ]
     },
     "ironheart:17506": {
-      "fetched_at": "2026-12-18T19:59:49Z",
+      "fetched_at": "2026-12-19T00:48:08Z",
       "page_count": 7,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:17510": {
@@ -1936,10 +1940,11 @@
       ]
     },
     "ironheart:1879": {
-      "fetched_at": "2026-12-18T19:59:52Z",
+      "fetched_at": "2026-12-19T00:48:11Z",
       "page_count": 75,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:18862": {
@@ -2823,10 +2828,11 @@
       ]
     },
     "ironheart:477": {
-      "fetched_at": "2026-12-18T13:10:43Z",
+      "fetched_at": "2026-12-19T00:48:17Z",
       "page_count": 251,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:4821": {
@@ -3585,7 +3591,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-18T19:58:31Z",
+  "recent_refreshed_at": "2026-12-19T00:47:17Z",
   "status": "ok",
   "top": {
     "cursor": 0,
