@@ -3,21 +3,21 @@
     "complete": false,
     "completed_at": "2026-11-15T16:34:17Z",
     "cycle": 2,
-    "node_index": 26,
+    "node_index": 32,
     "page": 3,
-    "pages_walked": 495,
+    "pages_walked": 510,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-19T00:47:11Z",
+  "last_attempt_at": "2026-12-19T09:31:12Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-19T00:48:20Z",
-    "new_posts": 120,
-    "new_threads": 1,
-    "requests": 24,
-    "updated_threads": 300
+    "at": "2026-12-19T09:32:15Z",
+    "new_posts": 69,
+    "new_threads": 0,
+    "requests": 22,
+    "updated_threads": 251
   },
-  "last_success_at": "2026-12-19T00:48:20Z",
+  "last_success_at": "2026-12-19T09:32:15Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -282,7 +282,7 @@
     },
     "141": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T19:54:10Z",
+      "backfill_done_at": "2026-12-19T09:31:57Z",
       "backfill_page": 3,
       "estimate_exact": true,
       "estimated_threads": 50,
@@ -292,7 +292,7 @@
     "142": {
       "backfill_done": true,
       "backfill_done_at": "2026-11-11T19:54:22Z",
-      "backfill_page": 4,
+      "backfill_page": 2,
       "estimate_exact": true,
       "estimated_threads": 71,
       "name": "Porter - Yoshida & Co.",
@@ -984,7 +984,7 @@
     },
     "76": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T19:53:58Z",
+      "backfill_done_at": "2026-12-19T09:31:45Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 4,
@@ -993,7 +993,7 @@
     },
     "77": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T19:54:01Z",
+      "backfill_done_at": "2026-12-19T09:31:48Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 4,
@@ -1002,7 +1002,7 @@
     },
     "78": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T19:53:49Z",
+      "backfill_done_at": "2026-12-19T09:31:36Z",
       "backfill_page": 3,
       "estimate_exact": true,
       "estimated_threads": 50,
@@ -1011,7 +1011,7 @@
     },
     "79": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T19:53:55Z",
+      "backfill_done_at": "2026-12-19T09:31:42Z",
       "backfill_page": 2,
       "estimate_exact": true,
       "estimated_threads": 36,
@@ -1047,8 +1047,8 @@
     },
     "82": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-11T11:22:09Z",
-      "backfill_page": 2,
+      "backfill_done_at": "2026-12-19T09:31:27Z",
+      "backfill_page": 5,
       "estimate_exact": true,
       "estimated_threads": 88,
       "name": "GOOD ART HLYWD › Other Accessories",
@@ -1727,10 +1727,11 @@
       ]
     },
     "ironheart:16389": {
-      "fetched_at": "2026-12-07T13:59:35Z",
+      "fetched_at": "2026-12-19T09:32:09Z",
       "page_count": 2,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:1663": {
@@ -1843,11 +1844,12 @@
       ]
     },
     "ironheart:17506": {
-      "fetched_at": "2026-12-19T00:48:08Z",
+      "fetched_at": "2026-12-19T09:32:15Z",
       "page_count": 7,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:17510": {
@@ -2828,11 +2830,12 @@
       ]
     },
     "ironheart:477": {
-      "fetched_at": "2026-12-19T00:48:17Z",
+      "fetched_at": "2026-12-19T09:32:12Z",
       "page_count": 251,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:4821": {
@@ -3033,6 +3036,13 @@
     "ironheart:6510": {
       "fetched_at": "2026-12-06T08:00:45Z",
       "page_count": 56,
+      "pages": [
+        1
+      ]
+    },
+    "ironheart:6532": {
+      "fetched_at": "2026-12-19T09:32:06Z",
+      "page_count": 15,
       "pages": [
         1
       ]
@@ -3591,7 +3601,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-19T00:47:17Z",
+  "recent_refreshed_at": "2026-12-19T09:31:18Z",
   "status": "ok",
   "top": {
     "cursor": 0,
