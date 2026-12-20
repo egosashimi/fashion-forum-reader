@@ -3,21 +3,21 @@
     "complete": false,
     "completed_at": "2026-11-15T16:34:17Z",
     "cycle": 2,
-    "node_index": 75,
+    "node_index": 89,
     "page": 1,
-    "pages_walked": 555,
+    "pages_walked": 570,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-20T05:27:42Z",
+  "last_attempt_at": "2026-12-20T12:45:05Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-20T05:28:51Z",
-    "new_posts": 104,
+    "at": "2026-12-20T12:46:12Z",
+    "new_posts": 100,
     "new_threads": 0,
-    "requests": 24,
-    "updated_threads": 119
+    "requests": 23,
+    "updated_threads": 116
   },
-  "last_success_at": "2026-12-20T05:28:51Z",
+  "last_success_at": "2026-12-20T12:46:12Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -39,7 +39,7 @@
     },
     "109": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-12T20:17:42Z",
+      "backfill_done_at": "2026-12-20T12:45:18Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 9,
@@ -57,7 +57,7 @@
     },
     "110": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-12T20:17:39Z",
+      "backfill_done_at": "2026-12-20T12:45:15Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 7,
@@ -1074,7 +1074,7 @@
     },
     "87": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:05:08Z",
+      "backfill_done_at": "2026-12-20T12:45:42Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 3,
@@ -1083,7 +1083,7 @@
     },
     "88": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:05:11Z",
+      "backfill_done_at": "2026-12-20T12:45:45Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 9,
@@ -1092,7 +1092,7 @@
     },
     "89": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:05:20Z",
+      "backfill_done_at": "2026-12-20T12:45:54Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 7,
@@ -1110,7 +1110,7 @@
     },
     "90": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:05:17Z",
+      "backfill_done_at": "2026-12-20T12:45:50Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 2,
@@ -1119,7 +1119,7 @@
     },
     "91": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:05:14Z",
+      "backfill_done_at": "2026-12-20T12:45:48Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 2,
@@ -1128,7 +1128,7 @@
     },
     "93": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:05:23Z",
+      "backfill_done_at": "2026-12-20T12:45:57Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 1,
@@ -1137,7 +1137,7 @@
     },
     "94": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-12T20:17:45Z",
+      "backfill_done_at": "2026-12-20T12:45:21Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 2,
@@ -1146,7 +1146,7 @@
     },
     "95": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:05:05Z",
+      "backfill_done_at": "2026-12-20T12:45:39Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 12,
@@ -1155,7 +1155,7 @@
     },
     "96": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:05:02Z",
+      "backfill_done_at": "2026-12-20T12:45:36Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 4,
@@ -1164,7 +1164,7 @@
     },
     "97": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:04:56Z",
+      "backfill_done_at": "2026-12-20T12:45:29Z",
       "backfill_page": 2,
       "estimate_exact": true,
       "estimated_threads": 21,
@@ -1173,7 +1173,7 @@
     },
     "98": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:04:50Z",
+      "backfill_done_at": "2026-12-20T12:45:24Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 13,
@@ -1182,7 +1182,7 @@
     },
     "99": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-13T02:04:59Z",
+      "backfill_done_at": "2026-12-20T12:45:33Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 6,
@@ -1368,10 +1368,11 @@
       ]
     },
     "ironheart:12174": {
-      "fetched_at": "2026-12-20T05:28:42Z",
+      "fetched_at": "2026-12-20T12:46:03Z",
       "page_count": 8,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:1219": {
@@ -1989,11 +1990,12 @@
       ]
     },
     "ironheart:19": {
-      "fetched_at": "2026-12-20T05:28:36Z",
+      "fetched_at": "2026-12-20T12:46:00Z",
       "page_count": 23,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:19061": {
@@ -2516,11 +2518,12 @@
       ]
     },
     "ironheart:2118": {
-      "fetched_at": "2026-12-20T05:28:39Z",
+      "fetched_at": "2026-12-20T12:46:06Z",
       "page_count": 10,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:217": {
@@ -3073,11 +3076,12 @@
       ]
     },
     "ironheart:6384": {
-      "fetched_at": "2026-12-20T05:28:48Z",
+      "fetched_at": "2026-12-20T12:46:12Z",
       "page_count": 5,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:6510": {
@@ -3448,11 +3452,12 @@
       ]
     },
     "ironheart:8407": {
-      "fetched_at": "2026-12-20T05:28:45Z",
+      "fetched_at": "2026-12-20T12:46:09Z",
       "page_count": 37,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:8415": {
@@ -3658,7 +3663,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-20T05:27:48Z",
+  "recent_refreshed_at": "2026-12-20T12:45:12Z",
   "status": "ok",
   "top": {
     "cursor": 0,
