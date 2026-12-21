@@ -8,16 +8,16 @@
     "pages_walked": 404,
     "started_at": "2026-11-08T17:15:33Z"
   },
-  "last_attempt_at": "2026-12-21T00:32:47Z",
+  "last_attempt_at": "2026-12-21T10:56:57Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-21T00:32:57Z",
+    "at": "2026-12-21T10:57:06Z",
     "new_posts": 30,
     "new_threads": 0,
     "requests": 4,
     "updated_threads": 60
   },
-  "last_success_at": "2026-12-21T00:32:57Z",
+  "last_success_at": "2026-12-21T10:57:06Z",
   "nodes": {
     "22-superdenim": {
       "backfill_done": true,
@@ -459,10 +459,11 @@
       ]
     },
     "superfuture:54375": {
-      "fetched_at": "2026-12-21T00:32:57Z",
+      "fetched_at": "2026-12-21T10:57:06Z",
       "page_count": 48,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "superfuture:56315": {
@@ -574,7 +575,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-21T00:32:54Z",
+  "recent_refreshed_at": "2026-12-21T10:57:03Z",
   "status": "ok",
   "top": {
     "cursor": 0,
