@@ -8,16 +8,16 @@
     "pages_walked": 853,
     "started_at": "2026-11-08T17:14:01Z"
   },
-  "last_attempt_at": "2026-12-22T02:46:02Z",
+  "last_attempt_at": "2026-12-22T10:32:46Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-22T02:46:14Z",
-    "new_posts": 22,
-    "new_threads": 1,
-    "requests": 5,
-    "updated_threads": 42
+    "at": "2026-12-22T10:32:52Z",
+    "new_posts": 0,
+    "new_threads": 0,
+    "requests": 3,
+    "updated_threads": 43
   },
-  "last_success_at": "2026-12-22T02:46:14Z",
+  "last_success_at": "2026-12-22T10:32:52Z",
   "nodes": {
     "outerwear-and-workwear.4": {
       "backfill_done": true,
@@ -1847,7 +1847,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-22T02:46:08Z",
+  "recent_refreshed_at": "2026-12-22T10:32:52Z",
   "status": "ok",
   "top": {
     "cursor": 0,
