@@ -3,21 +3,21 @@
     "complete": false,
     "completed_at": "2026-11-15T16:34:17Z",
     "cycle": 2,
-    "node_index": 111,
-    "page": 4,
-    "pages_walked": 630,
+    "node_index": 115,
+    "page": 2,
+    "pages_walked": 645,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-21T21:13:50Z",
+  "last_attempt_at": "2026-12-22T02:47:50Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-21T21:15:35Z",
-    "new_posts": 112,
-    "new_threads": 2,
-    "requests": 36,
-    "updated_threads": 437
+    "at": "2026-12-22T02:49:32Z",
+    "new_posts": 99,
+    "new_threads": 0,
+    "requests": 35,
+    "updated_threads": 471
   },
-  "last_success_at": "2026-12-21T21:15:35Z",
+  "last_success_at": "2026-12-22T02:49:32Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -579,7 +579,7 @@
     },
     "27": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-14T18:26:35Z",
+      "backfill_done_at": "2026-12-22T02:48:59Z",
       "backfill_page": 3,
       "estimate_exact": true,
       "estimated_threads": 46,
@@ -588,8 +588,8 @@
     },
     "29": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-14T18:26:26Z",
-      "backfill_page": 3,
+      "backfill_done_at": "2026-12-22T02:48:50Z",
+      "backfill_page": 9,
       "estimate_exact": true,
       "estimated_threads": 168,
       "name": "Tell us all, What You've Got",
@@ -706,7 +706,7 @@
     "36": {
       "backfill_done": true,
       "backfill_done_at": "2026-11-14T18:26:56Z",
-      "backfill_page": 2,
+      "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 29,
       "name": "Heavy Weight Contests & Competitions",
@@ -723,7 +723,7 @@
     },
     "39": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-14T18:26:50Z",
+      "backfill_done_at": "2026-12-22T02:49:14Z",
       "backfill_page": 2,
       "estimate_exact": true,
       "estimated_threads": 37,
@@ -840,7 +840,7 @@
     },
     "57": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-14T18:26:44Z",
+      "backfill_done_at": "2026-12-22T02:49:08Z",
       "backfill_page": 3,
       "estimate_exact": true,
       "estimated_threads": 53,
@@ -1231,10 +1231,11 @@
       ]
     },
     "ironheart:10396": {
-      "fetched_at": "2026-12-21T21:15:32Z",
+      "fetched_at": "2026-12-22T02:49:32Z",
       "page_count": 2,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:10397": {
@@ -1672,6 +1673,13 @@
     "ironheart:1507": {
       "fetched_at": "2026-12-06T08:00:47Z",
       "page_count": 75,
+      "pages": [
+        1
+      ]
+    },
+    "ironheart:15373": {
+      "fetched_at": "2026-12-22T02:49:20Z",
+      "page_count": 39,
       "pages": [
         1
       ]
@@ -3080,6 +3088,13 @@
         1
       ]
     },
+    "ironheart:6112": {
+      "fetched_at": "2026-12-22T02:49:23Z",
+      "page_count": 23,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:614": {
       "fetched_at": "2026-12-06T00:24:15Z",
       "page_count": 121,
@@ -3225,10 +3240,11 @@
       ]
     },
     "ironheart:6900": {
-      "fetched_at": "2026-12-21T21:15:26Z",
+      "fetched_at": "2026-12-22T02:49:26Z",
       "page_count": 15,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:6903": {
@@ -3637,10 +3653,11 @@
       ]
     },
     "ironheart:9319": {
-      "fetched_at": "2026-12-21T21:15:29Z",
+      "fetched_at": "2026-12-22T02:49:29Z",
       "page_count": 24,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:934": {
@@ -3744,10 +3761,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-21T21:13:56Z",
+  "recent_refreshed_at": "2026-12-22T02:47:56Z",
   "status": "ok",
   "top": {
-    "cursor": 26,
+    "cursor": 42,
     "refreshed_at": "2026-12-18T19:59:01Z"
   }
 }
