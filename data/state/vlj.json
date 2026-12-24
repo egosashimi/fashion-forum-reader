@@ -8,16 +8,16 @@
     "pages_walked": 1082,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-12-24T10:44:33Z",
+  "last_attempt_at": "2026-12-24T19:01:03Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-24T10:45:18Z",
+    "at": "2026-12-24T19:01:48Z",
     "new_posts": 0,
     "new_threads": 0,
     "requests": 16,
     "updated_threads": 319
   },
-  "last_success_at": "2026-12-24T10:45:18Z",
+  "last_success_at": "2026-12-24T19:01:48Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -1552,7 +1552,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-24T10:45:18Z",
+  "recent_refreshed_at": "2026-12-24T19:01:48Z",
   "status": "ok",
   "top": {
     "cursor": 0,
