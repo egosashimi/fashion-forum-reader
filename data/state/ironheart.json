@@ -3,21 +3,21 @@
     "complete": false,
     "completed_at": "2026-11-15T16:34:17Z",
     "cycle": 2,
-    "node_index": 129,
-    "page": 6,
-    "pages_walked": 735,
+    "node_index": 133,
+    "page": 1,
+    "pages_walked": 750,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-24T01:38:15Z",
+  "last_attempt_at": "2026-12-24T10:45:19Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-24T01:40:00Z",
-    "new_posts": 120,
-    "new_threads": 0,
+    "at": "2026-12-24T10:47:04Z",
+    "new_posts": 104,
+    "new_threads": 1,
     "requests": 36,
-    "updated_threads": 517
+    "updated_threads": 493
   },
-  "last_success_at": "2026-12-24T01:40:00Z",
+  "last_success_at": "2026-12-24T10:47:04Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -382,7 +382,7 @@
     },
     "16": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-15T16:33:50Z",
+      "backfill_done_at": "2026-12-24T10:46:46Z",
       "backfill_page": 1,
       "estimate_exact": true,
       "estimated_threads": 2,
@@ -499,7 +499,7 @@
       "backfill_done_at": "2026-12-22T19:32:08Z",
       "backfill_page": 14,
       "estimate_exact": true,
-      "estimated_threads": 153,
+      "estimated_threads": 154,
       "name": "News",
       "pages": 8
     },
@@ -583,7 +583,7 @@
     },
     "24": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-15T16:33:41Z",
+      "backfill_done_at": "2026-12-24T10:46:37Z",
       "backfill_page": 10,
       "estimate_exact": true,
       "estimated_threads": 197,
@@ -723,7 +723,7 @@
     },
     "35": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-15T16:33:47Z",
+      "backfill_done_at": "2026-12-24T10:46:43Z",
       "backfill_page": 2,
       "estimate_exact": true,
       "estimated_threads": 23,
@@ -1063,8 +1063,8 @@
     },
     "8": {
       "backfill_done": true,
-      "backfill_done_at": "2026-11-15T06:57:32Z",
-      "backfill_page": 5,
+      "backfill_done_at": "2026-12-24T10:46:07Z",
+      "backfill_page": 7,
       "estimate_exact": true,
       "estimated_threads": 135,
       "name": "Footwear",
@@ -1749,12 +1749,20 @@
         2
       ]
     },
+    "ironheart:15231": {
+      "fetched_at": "2026-12-24T10:47:01Z",
+      "page_count": 5,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:15373": {
-      "fetched_at": "2026-12-23T19:14:15Z",
+      "fetched_at": "2026-12-24T10:46:52Z",
       "page_count": 39,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:15412": {
@@ -2719,6 +2727,13 @@
         1
       ]
     },
+    "ironheart:20710": {
+      "fetched_at": "2026-12-24T10:46:49Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:21": {
       "fetched_at": "2026-11-28T17:45:02Z",
       "page_count": 55,
@@ -3049,11 +3064,12 @@
       ]
     },
     "ironheart:4506": {
-      "fetched_at": "2026-12-24T01:39:48Z",
+      "fetched_at": "2026-12-24T10:47:04Z",
       "page_count": 18,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:4598": {
@@ -3288,10 +3304,11 @@
       ]
     },
     "ironheart:6104": {
-      "fetched_at": "2026-12-22T19:32:59Z",
-      "page_count": 25,
+      "fetched_at": "2026-12-24T10:46:58Z",
+      "page_count": 26,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:6112": {
@@ -3836,11 +3853,12 @@
       ]
     },
     "ironheart:898": {
-      "fetched_at": "2026-12-24T01:39:45Z",
+      "fetched_at": "2026-12-24T10:46:55Z",
       "page_count": 6,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:9082": {
@@ -3982,10 +4000,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-24T01:38:21Z",
+  "recent_refreshed_at": "2026-12-24T10:45:25Z",
   "status": "ok",
   "top": {
-    "cursor": 164,
+    "cursor": 176,
     "refreshed_at": "2026-12-18T19:59:01Z"
   }
 }
