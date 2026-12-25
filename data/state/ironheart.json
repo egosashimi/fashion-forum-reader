@@ -8,16 +8,16 @@
     "pages_walked": 759,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-25T10:54:20Z",
+  "last_attempt_at": "2026-12-25T18:54:15Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-25T10:55:17Z",
-    "new_posts": 93,
-    "new_threads": 0,
-    "requests": 20,
-    "updated_threads": 216
+    "at": "2026-12-25T18:55:09Z",
+    "new_posts": 80,
+    "new_threads": 55,
+    "requests": 19,
+    "updated_threads": 110
   },
-  "last_success_at": "2026-12-25T10:55:17Z",
+  "last_success_at": "2026-12-25T18:55:09Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -712,7 +712,8 @@
     "330": {
       "estimate_exact": true,
       "estimated_threads": 1,
-      "name": "Two Moon"
+      "name": "Two Moon",
+      "pages": 1
     },
     "34": {
       "backfill_done": true,
@@ -762,7 +763,8 @@
     "40": {
       "estimate_exact": true,
       "estimated_threads": 55,
-      "name": "WESCO - West Coast Shoe Company"
+      "name": "WESCO - West Coast Shoe Company",
+      "pages": 3
     },
     "41": {
       "backfill_done": true,
@@ -1311,11 +1313,12 @@
       ]
     },
     "ironheart:10493": {
-      "fetched_at": "2026-12-25T10:55:05Z",
+      "fetched_at": "2026-12-25T18:55:03Z",
       "page_count": 9,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:10494": {
@@ -1581,11 +1584,12 @@
       ]
     },
     "ironheart:13160": {
-      "fetched_at": "2026-12-25T10:55:14Z",
+      "fetched_at": "2026-12-25T18:55:09Z",
       "page_count": 26,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:13174": {
@@ -1628,6 +1632,13 @@
         1,
         2,
         3
+      ]
+    },
+    "ironheart:1352": {
+      "fetched_at": "2026-12-25T18:55:00Z",
+      "page_count": 12,
+      "pages": [
+        1
       ]
     },
     "ironheart:13534": {
@@ -3106,11 +3117,12 @@
       ]
     },
     "ironheart:4592": {
-      "fetched_at": "2026-12-25T10:55:11Z",
+      "fetched_at": "2026-12-25T18:55:06Z",
       "page_count": 16,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:4598": {
@@ -4044,10 +4056,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-25T10:54:26Z",
+  "recent_refreshed_at": "2026-12-25T18:54:21Z",
   "status": "ok",
   "top": {
-    "cursor": 242,
+    "cursor": 262,
     "refreshed_at": "2026-12-18T19:59:01Z"
   }
 }
