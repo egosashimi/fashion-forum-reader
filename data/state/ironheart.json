@@ -8,16 +8,16 @@
     "pages_walked": 759,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-25T18:54:15Z",
+  "last_attempt_at": "2026-12-26T01:27:20Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-25T18:55:09Z",
-    "new_posts": 80,
-    "new_threads": 55,
-    "requests": 19,
-    "updated_threads": 110
+    "at": "2026-12-26T01:28:11Z",
+    "new_posts": 60,
+    "new_threads": 1,
+    "requests": 18,
+    "updated_threads": 143
   },
-  "last_success_at": "2026-12-25T18:55:09Z",
+  "last_success_at": "2026-12-26T01:28:11Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -1183,7 +1183,8 @@
     "92": {
       "estimate_exact": true,
       "estimated_threads": 1,
-      "name": "Wolfman Barber Shop"
+      "name": "Wolfman Barber Shop",
+      "pages": 1
     },
     "93": {
       "backfill_done": true,
@@ -1345,6 +1346,13 @@
         3
       ]
     },
+    "ironheart:10580": {
+      "fetched_at": "2026-12-26T01:28:05Z",
+      "page_count": 2,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:108": {
       "fetched_at": "2026-11-20T02:31:53Z",
       "page_count": 105,
@@ -1438,10 +1446,11 @@
       ]
     },
     "ironheart:121": {
-      "fetched_at": "2026-12-04T22:43:33Z",
-      "page_count": 184,
+      "fetched_at": "2026-12-26T01:28:08Z",
+      "page_count": 185,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:12130": {
@@ -1635,10 +1644,11 @@
       ]
     },
     "ironheart:1352": {
-      "fetched_at": "2026-12-25T18:55:00Z",
+      "fetched_at": "2026-12-26T01:28:11Z",
       "page_count": 12,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:13534": {
@@ -4056,10 +4066,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-25T18:54:21Z",
+  "recent_refreshed_at": "2026-12-26T01:27:26Z",
   "status": "ok",
   "top": {
-    "cursor": 262,
+    "cursor": 287,
     "refreshed_at": "2026-12-18T19:59:01Z"
   }
 }
