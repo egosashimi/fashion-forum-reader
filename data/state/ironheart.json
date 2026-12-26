@@ -8,16 +8,16 @@
     "pages_walked": 759,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-26T10:25:35Z",
+  "last_attempt_at": "2026-12-26T17:47:51Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-26T10:26:26Z",
-    "new_posts": 51,
+    "at": "2026-12-26T17:48:48Z",
+    "new_posts": 79,
     "new_threads": 1,
-    "requests": 18,
-    "updated_threads": 142
+    "requests": 20,
+    "updated_threads": 36
   },
-  "last_success_at": "2026-12-26T10:26:26Z",
+  "last_success_at": "2026-12-26T17:48:48Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -624,7 +624,7 @@
       "backfill_done_at": "2026-12-23T10:34:51Z",
       "backfill_page": 23,
       "estimate_exact": true,
-      "estimated_threads": 443,
+      "estimated_threads": 444,
       "name": "General Chat",
       "pages": 23
     },
@@ -1513,10 +1513,11 @@
       ]
     },
     "ironheart:12449": {
-      "fetched_at": "2026-11-21T19:38:13Z",
+      "fetched_at": "2026-12-26T17:48:36Z",
       "page_count": 25,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:12509": {
@@ -2790,6 +2791,13 @@
         1
       ]
     },
+    "ironheart:20717": {
+      "fetched_at": "2026-12-26T17:48:42Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:21": {
       "fetched_at": "2026-11-28T17:45:02Z",
       "page_count": 55,
@@ -2968,6 +2976,13 @@
         1,
         2,
         3
+      ]
+    },
+    "ironheart:3297": {
+      "fetched_at": "2026-12-26T17:48:39Z",
+      "page_count": 6,
+      "pages": [
+        1
       ]
     },
     "ironheart:333": {
@@ -3288,6 +3303,13 @@
         1,
         2,
         3
+      ]
+    },
+    "ironheart:5371": {
+      "fetched_at": "2026-12-26T17:48:45Z",
+      "page_count": 2,
+      "pages": [
+        1
       ]
     },
     "ironheart:538": {
@@ -3877,10 +3899,11 @@
       ]
     },
     "ironheart:8459": {
-      "fetched_at": "2026-12-26T10:26:20Z",
+      "fetched_at": "2026-12-26T17:48:48Z",
       "page_count": 2,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "ironheart:8471": {
@@ -4075,10 +4098,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-26T10:25:41Z",
+  "recent_refreshed_at": "2026-12-26T17:47:57Z",
   "status": "ok",
   "top": {
-    "cursor": 322,
+    "cursor": 358,
     "refreshed_at": "2026-12-18T19:59:01Z"
   }
 }
