@@ -8,16 +8,16 @@
     "pages_walked": 759,
     "started_at": "2026-11-08T17:20:57Z"
   },
-  "last_attempt_at": "2026-12-30T17:13:54Z",
+  "last_attempt_at": "2026-12-30T23:52:34Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-30T17:14:54Z",
-    "new_posts": 101,
+    "at": "2026-12-30T23:53:34Z",
+    "new_posts": 100,
     "new_threads": 1,
     "requests": 21,
-    "updated_threads": 254
+    "updated_threads": 220
   },
-  "last_success_at": "2026-12-30T17:14:54Z",
+  "last_success_at": "2026-12-30T23:53:34Z",
   "nodes": {
     "10": {
       "backfill_done": true,
@@ -624,7 +624,7 @@
       "backfill_done_at": "2026-12-23T10:34:51Z",
       "backfill_page": 23,
       "estimate_exact": true,
-      "estimated_threads": 444,
+      "estimated_threads": 445,
       "name": "General Chat",
       "pages": 23
     },
@@ -2035,6 +2035,13 @@
         3
       ]
     },
+    "ironheart:17287": {
+      "fetched_at": "2026-12-30T23:53:25Z",
+      "page_count": 18,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:17288": {
       "fetched_at": "2026-12-23T01:33:01Z",
       "page_count": 32,
@@ -2717,6 +2724,13 @@
         1
       ]
     },
+    "ironheart:20090": {
+      "fetched_at": "2026-12-30T23:53:19Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:20204": {
       "fetched_at": "2026-11-23T13:24:39Z",
       "page_count": 1,
@@ -2751,6 +2765,13 @@
     "ironheart:20435": {
       "fetched_at": "2026-11-11T19:54:31Z",
       "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "ironheart:2046": {
+      "fetched_at": "2026-12-30T23:53:31Z",
+      "page_count": 81,
       "pages": [
         1
       ]
@@ -2899,6 +2920,13 @@
         1
       ]
     },
+    "ironheart:20738": {
+      "fetched_at": "2026-12-30T23:53:22Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "ironheart:21": {
       "fetched_at": "2026-11-28T17:45:02Z",
       "page_count": 55,
@@ -2991,6 +3019,13 @@
     "ironheart:2623": {
       "fetched_at": "2026-12-09T21:31:38Z",
       "page_count": 5,
+      "pages": [
+        1
+      ]
+    },
+    "ironheart:2710": {
+      "fetched_at": "2026-12-30T23:53:28Z",
+      "page_count": 12,
       "pages": [
         1
       ]
@@ -3172,11 +3207,12 @@
       ]
     },
     "ironheart:3729": {
-      "fetched_at": "2026-12-30T17:14:42Z",
+      "fetched_at": "2026-12-30T23:53:34Z",
       "page_count": 19,
       "pages": [
         1,
-        2
+        2,
+        3
       ]
     },
     "ironheart:377": {
@@ -4312,10 +4348,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-30T17:14:00Z",
+  "recent_refreshed_at": "2026-12-30T23:52:40Z",
   "status": "ok",
   "top": {
-    "cursor": 732,
+    "cursor": 744,
     "refreshed_at": "2026-12-18T19:59:01Z"
   }
 }
