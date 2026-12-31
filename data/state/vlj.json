@@ -8,16 +8,16 @@
     "pages_walked": 1082,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2026-12-30T23:51:06Z",
+  "last_attempt_at": "2026-12-31T06:58:27Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-30T23:52:33Z",
-    "new_posts": 19,
-    "new_threads": 1,
+    "at": "2026-12-31T06:59:54Z",
+    "new_posts": 2,
+    "new_threads": 2,
     "requests": 30,
-    "updated_threads": 570
+    "updated_threads": 561
   },
-  "last_success_at": "2026-12-30T23:52:33Z",
+  "last_success_at": "2026-12-31T06:59:54Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -1624,6 +1624,20 @@
         1
       ]
     },
+    "vlj:43363": {
+      "fetched_at": "2026-12-31T06:59:54Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vlj:43364": {
+      "fetched_at": "2026-12-31T06:59:51Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vlj:6885": {
       "fetched_at": "2026-11-14T22:43:55Z",
       "page_count": 25,
@@ -1643,10 +1657,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-30T23:51:51Z",
+  "recent_refreshed_at": "2026-12-31T06:59:12Z",
   "status": "ok",
   "top": {
-    "cursor": 12,
+    "cursor": 24,
     "refreshed_at": "2026-12-27T19:55:48Z"
   }
 }
