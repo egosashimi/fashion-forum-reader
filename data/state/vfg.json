@@ -8,16 +8,16 @@
     "pages_walked": 1231,
     "started_at": "2026-11-08T17:17:06Z"
   },
-  "last_attempt_at": "2026-12-31T23:47:02Z",
+  "last_attempt_at": "2027-01-01T07:21:29Z",
   "last_error": null,
   "last_run": {
-    "at": "2026-12-31T23:47:24Z",
-    "new_posts": 0,
-    "new_threads": 0,
-    "requests": 8,
-    "updated_threads": 141
+    "at": "2027-01-01T07:21:56Z",
+    "new_posts": 2,
+    "new_threads": 2,
+    "requests": 10,
+    "updated_threads": 138
   },
-  "last_success_at": "2026-12-31T23:47:24Z",
+  "last_success_at": "2027-01-01T07:21:56Z",
   "nodes": {
     "public-labels-for-the-label-resource-add-here.41": {
       "backfill_done": true,
@@ -1242,6 +1242,20 @@
         1
       ]
     },
+    "vfg:88543": {
+      "fetched_at": "2027-01-01T07:21:56Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
+    "vfg:88544": {
+      "fetched_at": "2027-01-01T07:21:53Z",
+      "page_count": 1,
+      "pages": [
+        1
+      ]
+    },
     "vfg:9332": {
       "fetched_at": "2026-11-11T01:26:07Z",
       "page_count": 5,
@@ -1261,7 +1275,7 @@
       ]
     }
   },
-  "recent_refreshed_at": "2026-12-31T23:47:24Z",
+  "recent_refreshed_at": "2027-01-01T07:21:50Z",
   "status": "ok",
   "top": {
     "cursor": 0,
