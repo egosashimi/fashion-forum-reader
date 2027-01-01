@@ -8,16 +8,16 @@
     "pages_walked": 1082,
     "started_at": "2026-11-08T17:19:21Z"
   },
-  "last_attempt_at": "2027-01-01T17:38:24Z",
+  "last_attempt_at": "2027-01-01T23:55:38Z",
   "last_error": null,
   "last_run": {
-    "at": "2027-01-01T17:39:54Z",
-    "new_posts": 29,
-    "new_threads": 3,
-    "requests": 31,
-    "updated_threads": 560
+    "at": "2027-01-01T23:57:02Z",
+    "new_posts": 16,
+    "new_threads": 0,
+    "requests": 29,
+    "updated_threads": 561
   },
-  "last_success_at": "2027-01-01T17:39:54Z",
+  "last_success_at": "2027-01-01T23:57:02Z",
   "nodes": {
     "care-preservation.14": {
       "backfill_done": true,
@@ -42,9 +42,9 @@
       "backfill_done_at": "2026-12-14T01:14:19Z",
       "backfill_page": 270,
       "estimate_exact": false,
-      "estimated_threads": 5400,
+      "estimated_threads": 5420,
       "name": "eBay / Auction Talk",
-      "pages": 270
+      "pages": 271
     },
     "foreign-flight-jackets.12": {
       "backfill_done": true,
@@ -1653,10 +1653,11 @@
       ]
     },
     "vlj:43370": {
-      "fetched_at": "2027-01-01T17:39:48Z",
+      "fetched_at": "2027-01-01T23:57:02Z",
       "page_count": 2,
       "pages": [
-        1
+        1,
+        2
       ]
     },
     "vlj:43371": {
@@ -1685,10 +1686,10 @@
       ]
     }
   },
-  "recent_refreshed_at": "2027-01-01T17:39:09Z",
+  "recent_refreshed_at": "2027-01-01T23:56:23Z",
   "status": "ok",
   "top": {
-    "cursor": 72,
-    "refreshed_at": "2026-12-27T19:55:48Z"
+    "cursor": 0,
+    "refreshed_at": "2027-01-01T23:56:59Z"
   }
 }
